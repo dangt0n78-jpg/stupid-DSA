@@ -1,0 +1,50 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "5\nABC\nABEF\nDEF\nABCDE\nFGH",
+    "output": "2"
+  },
+  {
+    "label": "Ví dụ 2",
+    "isSample": true,
+    "input": "6\nBDE\nFGH\nDEF\nABC\nBDE\nABEF",
+    "output": "3"
+  },
+  {
+    "label": "Ví dụ 3",
+    "isSample": true,
+    "input": "4\nXYZ\nXYZ\nABYZ\nZ",
+    "output": "4"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "3\nBHE\nGDBH\nDHFGA",
+    "output": "3"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "3\nFEAB\nFED\nEDBAC",
+    "output": "4"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "4\nDFE\nEDF\nHFG\nDFE",
+    "output": "5"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "4\nDFE\nBAC\nCBA\nFABE",
+    "output": "2"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "2\nDHF\nBGE",
+    "output": "0"
+  }
+]

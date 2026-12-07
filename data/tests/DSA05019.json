@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n6 5\n0 1 1 0 1\n1 1 0 1 0\n0 1 1 1 0\n1 1 1 1 0\n1 1 1 1 1\n0 0 0 0 0\n2 2\n0 0\n0 0",
+    "output": "3\n0"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "1\n6 5\n0 1 1 0 1\n1 1 0 1 0\n0 1 1 1 0\n1 1 1 1 0",
+    "output": "2"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "2\n1 1 1 1 1\n0 0 0 0 0\n2 2\n0 0\n0 0\n6 5\n0 1 1 0 1\n1 1 0 1 0\n0 1 1 1 0\n1 1 1 1 0",
+    "output": "1\r\n0"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "1\n1 1 1 1 1\n0 0 0 0 0\n2 2\n0 0\n0 0",
+    "output": "1"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "2\n6 5\n1 0 1 1 0\n0 1 0 1 1\n0 1 1 1 0\n0 1 1 1 1\n1 1 1 1 1\n0 0 0 0 0\n2 2\n0 0\n0 0",
+    "output": "3\r\n0"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "2\n6 5\n0 1 1 1 0\n1 1 1 0 0\n0 1 1 0 1\n1 1 0 1 1\n1 1 1 1 1\n0 0 0 0 0\n2 2\n0 0\n0 0",
+    "output": "2\r\n0"
+  }
+]

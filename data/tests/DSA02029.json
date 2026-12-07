@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "3",
+    "output": "A -> C\nA -> B\nC -> B\nA -> C\nB -> A\nB -> C\nA -> C"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "1",
+    "output": "A -> C"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "2",
+    "output": "A -> B\r\nA -> C\r\nB -> C"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "4",
+    "output": "A -> B\r\nA -> C\r\nB -> C\r\nA -> B\r\nC -> A\r\nC -> B\r\nA -> B\r\nA -> C\r\nB -> C\r\nB -> A\r\nC -> A\r\nB -> C\r\nA -> B\r\nA -> C\r\nB -> C"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "5",
+    "output": "A -> C\r\nA -> B\r\nC -> B\r\nA -> C\r\nB -> A\r\nB -> C\r\nA -> C\r\nA -> B\r\nC -> B\r\nC -> A\r\nB -> A\r\nC -> B\r\nA -> C\r\nA -> B\r\nC -> B\r\nA -> C\r\nB -> A\r\nB -> C\r\nA -> C\r\nB -> A\r\nC -> B\r\nC -> A\r\nB -> A\r\nB -> C\r\nA -> C\r\nA -> B\r\nC -> B\r\nA -> C\r\nB -> A\r\nB -> C\r\nA -> C"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "6",
+    "output": "A -> B\r\nA -> C\r\nB -> C\r\nA -> B\r\nC -> A\r\nC -> B\r\nA -> B\r\nA -> C\r\nB -> C\r\nB -> A\r\nC -> A\r\nB -> C\r\nA -> B\r\nA -> C\r\nB -> C\r\nA -> B\r\nC -> A\r\nC -> B\r\nA -> B\r\nC -> A\r\nB -> C\r\nB -> A\r\nC -> A\r\nC -> B\r\nA -> B\r\nA -> C\r\nB -> C\r\nA -> B\r\nC -> A\r\nC -> B\r\nA -> B\r\nA -> C\r\nB -> C\r\nB -> A\r\nC -> A\r\nB -> C\r\nA -> B\r\nA -> C\r\nB -> C\r\nB -> A\r\nC -> A\r\nC -> B\r\nA -> B\r\nC -> A\r\nB -> C\r\nB -> A\r\nC -> A\r\nB -> C\r\nA -> B\r\nA -> C\r\nB -> C\r\nA -> B\r\nC -> A\r\nC -> B\r\nA -> B\r\nA -> C\r\nB -> C\r\nB -> A\r\nC -> A\r\nB -> C\r\nA -> B\r\nA -> C\r\nB -> C"
+  }
+]

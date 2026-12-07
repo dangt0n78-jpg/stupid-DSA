@@ -1,0 +1,8 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "1\n3\n.X.\n.X.\n...\n0 0 0 2",
+    "output": "3"
+  }
+]

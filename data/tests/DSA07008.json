@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n(A+(B+C)\n((A*B)+C)",
+    "output": "ABC++\nAB*C+"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "4\n(A+(A+B)\n(B+(B+B)\n((C*B)+B)\n((C*C)+A)",
+    "output": "AAB++\r\nBBB++\r\nCB*B+\r\nCC*A+"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "3\n((A*B)+C)((A*B)+C)\n(A+(B+C)(A+(B+C)\n((A*B)+C)((A*B)+C)",
+    "output": "AB*C+AB*C+\r\nABC+ABC+++\r\nAB*C+AB*C+"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "4\n(B+(A+C)\n(A+(C+C)\n(C+(B+C)\n(A+(A+A)",
+    "output": "BAC++\r\nACC++\r\nCBC++\r\nAAA++"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "3\n(A+(B+C)(A+(B+C)\n((A*B)+C)((A*B)+C)\n((A*B)+C)((A*B)+C)",
+    "output": "ABC+ABC+++\r\nAB*C+AB*C+\r\nAB*C+AB*C+"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "2\n(C+(B+A)\n(C+(A+C)",
+    "output": "CBA++\r\nCAC++"
+  }
+]

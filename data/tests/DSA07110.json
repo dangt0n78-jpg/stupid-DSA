@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n[()]{}{[()()]()}\n[(])",
+    "output": "YES\nNO"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "4\n[(])\n[(])\n[()]{}{[()()]()}\n[(])",
+    "output": "NO\r\nNO\r\nYES\r\nNO"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "3\n[()]{}{[()()]()}\n[(])[(])\n)]([",
+    "output": "YES\r\nNO\r\nNO"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "4\n[()]{}{[()()]()}\n[(])\n[(])\n[(])",
+    "output": "YES\r\nNO\r\nNO\r\nNO"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "2\n)]([\n[()]{}{[()()]()}",
+    "output": "NO\r\nYES"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "3\n[(])\n[(])\n[(])",
+    "output": "NO\r\nNO\r\nNO"
+  }
+]

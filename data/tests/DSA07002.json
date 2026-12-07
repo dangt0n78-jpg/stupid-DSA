@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "9\nPUSH 1\nPUSH 2\nPOP\nPRINT\nPUSH 3\nPRINT\nPOP\nPOP\nPRINT",
+    "output": "1\n3\nNONE"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "9\nPUSH 36\nPOP\nPOP\nPOP\nPRINT\nPUSH 8\nPUSH 40\nPRINT\nPRINT",
+    "output": "NONE\r\n40\r\n40"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "11\nPUSH 2\nPUSH 33\nPUSH 35\nPUSH 38\nPUSH 30\nPUSH 37\nPRINT\nPUSH 38\nPUSH 40\nPRINT\nPRINT",
+    "output": "37\r\n40\r\n40"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "12\nPOP\nPUSH 18\nPRINT\nPUSH 44\nPRINT\nPOP\nPUSH 17\nPOP\nPUSH 44\nPUSH 20\nPRINT\nPRINT",
+    "output": "18\r\n44\r\n20\r\n20"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "7\nPRINT\nPUSH 38\nPUSH 43\nPRINT\nPOP\nPOP\nPRINT",
+    "output": "NONE\r\n43\r\nNONE"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "10\nPUSH 10\nPUSH 14\nPUSH 17\nPRINT\nPUSH 5\nPOP\nPUSH 3\nPUSH 15\nPOP\nPRINT",
+    "output": "17\r\n3"
+  }
+]

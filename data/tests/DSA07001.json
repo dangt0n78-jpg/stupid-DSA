@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "push 3\npush 5\nshow\npush 7\nshow\npop\npop\nshow",
+    "output": "3 5\n3 5 7\n3"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "push 33\npush 41\npush 48\npop\npush 27\nshow\npush 16\npush 32\npush 29\nshow",
+    "output": "33 41 27 \r\n33 41 27 16 32 29"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "push 46\npush 5\nshow\npush 16\nshow\npush 2\npop\npush 45\nshow\npop\npush 43\nshow",
+    "output": "46 5 \r\n46 5 16 \r\n46 5 16 45 \r\n46 5 16 43"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "push 24\npop\npush 18\nshow\nshow\npop\npush 42\npush 2\nshow\npush 12\nshow\nshow",
+    "output": "18 \r\n18 \r\n42 2 \r\n42 2 12 \r\n42 2 12"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "push 25\npush 30\npush 2\nshow\npush 2\npop\npush 49\npush 12\npop\npop\nshow",
+    "output": "25 30 2 \r\n25 30 2"
+  }
+]

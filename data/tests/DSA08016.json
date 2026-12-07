@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "1\n1 0 2\n8 6 0 3\n7 5 4",
+    "output": "5"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "1\n1 0 2\n3 0 6 8\n4 5 7",
+    "output": "21"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "1\n1 0 2\n6 0 8 3\n7 5 4",
+    "output": "21"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "1\n1 0 2\n8 0 3 6\n5 7 4",
+    "output": "22"
+  }
+]

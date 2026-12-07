@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "12345\n5\nq 1 5\nq 5 5\nc 4 3\nq 3 5\nq 3 4",
+    "output": "NO\nYES\nNO\nYES"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "144332124\n6\nq 6 9\nq 3 3\nc 1 4\nc 7 1\nq 2 5\nc 6 4",
+    "output": "NO\r\nYES\r\nNO"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "4212241\n4\nc 5 1\nc 5 4\nq 6 7\nq 7 7",
+    "output": "NO\r\nYES"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "2443444241313\n7\nc 13 4\nq 11 13\nq 8 13\nq 11 11\nq 5 6\nq 3 9\nq 11 12",
+    "output": "NO\r\nNO\r\nYES\r\nYES\r\nNO\r\nNO"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "1333244\n6\nq 5 5\nc 4 3\nq 2 3\nq 1 3\nq 7 7\nq 4 6",
+    "output": "YES\r\nYES\r\nNO\r\nYES\r\nNO"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "333122344234\n4\nq 10 11\nq 12 12\nc 3 2\nq 1 9",
+    "output": "NO\r\nYES\r\nNO"
+  }
+]

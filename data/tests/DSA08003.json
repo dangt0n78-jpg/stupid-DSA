@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "10\nPUSHBACK 1\nPUSHFRONT 2\nPUSHBACK 3\nPRINTFRONT\nPOPFRONT\nPRINTFRONT\nPOPFRONT\nPRINTBACK\nPOPFRONT\nPRINTBACK",
+    "output": "2\n1\n3\nNONE"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "13\nPRINTBACK\nPUSHBACK 20\nPUSHFRONT 19\nPUSHBACK 3\nPUSHFRONT 16\nPUSHFRONT 15\nPRINTBACK\nPRINTBACK\nPUSHBACK 29\nPOPFRONT\nPOPFRONT\nPRINTFRONT\nPRINTFRONT",
+    "output": "NONE\r\n3\r\n3\r\n19\r\n19"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "15\nPUSHBACK 26\nPOPBACK\nPRINTBACK\nPUSHBACK 44\nPRINTBACK\nPOPFRONT\nPRINTBACK\nPUSHFRONT 44\nPOPBACK\nPRINTBACK\nPOPFRONT\nPUSHBACK 10\nPUSHFRONT 45\nPRINTBACK\nPRINTFRONT",
+    "output": "NONE\r\n44\r\nNONE\r\nNONE\r\n10\r\n45"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "11\nPOPFRONT\nPRINTFRONT\nPRINTFRONT\nPRINTBACK\nPOPFRONT\nPRINTBACK\nPOPBACK\nPRINTBACK\nPOPBACK\nPUSHBACK 8\nPRINTFRONT",
+    "output": "NONE\r\nNONE\r\nNONE\r\nNONE\r\nNONE\r\n8"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "10\nPUSHFRONT 23\nPRINTFRONT\nPUSHFRONT 44\nPOPFRONT\nPOPBACK\nPRINTBACK\nPRINTBACK\nPUSHFRONT 45\nPOPFRONT\nPRINTFRONT",
+    "output": "23\r\nNONE\r\nNONE\r\nNONE"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "13\nPOPFRONT\nPOPBACK\nPOPBACK\nPUSHBACK 31\nPOPFRONT\nPUSHFRONT 12\nPRINTBACK\nPRINTFRONT\nPUSHBACK 50\nPUSHBACK 6\nPOPFRONT\nPUSHBACK 3\nPRINTFRONT",
+    "output": "12\r\n12\r\n50"
+  }
+]

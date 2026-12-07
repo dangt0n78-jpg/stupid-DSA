@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\na-(b+c)\na-(b-c-(d+e))-f",
+    "output": "a-b-c\na-b+c+d+e-f"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "2\na-(b-f-(c+d))-c\nc-(a-f-(a+e))-c",
+    "output": "a-b+f+c+d-c\r\nc-a+f+a+e-c"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "4\na-(b+c)a-(b+c)\na-(b+c)a-(b+c)\na-(b-c-(d+e))-f\na-(b-c-(d+e))-f",
+    "output": "a-b-ca-b-c\r\na-b-ca-b-c\r\na-b+c+d+e-f\r\na-b+c+d+e-f"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "3\ne-(a-c-(a+e))-a\nb-(c+d)\nf-(d-c-(b+d))-d",
+    "output": "e-a+c+a+e-a\r\nb-c-d\r\nf-d+c+b+d-d"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "4\na-(b-e-(e+e))-f\nf-(d+b)\nd-(f+b)\nc-(c-c-(f+c))-e",
+    "output": "a-b+e+e+e-f\r\nf-d-b\r\nd-f-b\r\nc-c+c+f+c-e"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "4\na-(b+c)a-(b+c)\na-(b-c-(d+e))-f\na-(b+c)a-(b+c)\na-(b+c)a-(b+c)",
+    "output": "a-b-ca-b-c\r\na-b+c+d+e-f\r\na-b-ca-b-c\r\na-b-ca-b-c"
+  }
+]

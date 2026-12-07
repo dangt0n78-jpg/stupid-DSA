@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n3\n-8 -66 -60\n6\n-21 -67 -37 -18 4 -65  ",
+    "output": "-68\n-14"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "2\n10\n-48 10 14 10 1 11 -21 -36 -8 -21\n10\n-48 -32 9 -46 -40 -3 12 -59 4 -7",
+    "output": "2\r\n1"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "2\n7\n-44 -20 -65 -51 14 -49 -9\n7\n-67 1 -31 -6 -23 -42 -9",
+    "output": "5\r\n-5"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "2\n4\n-36 14 -16 -25\n5\n-53 -28 -22 -43 5",
+    "output": "-2\r\n-17"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "3\n3\n-8 -27 -45\n8\n-27 -12 -7 -24 -24 -11 -63 -23\n4\n-12 -61 -45 4",
+    "output": "-35\r\n-18\r\n-8"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "3\n7\n-51 -50 -66 -28 5 -49 -32\n7\n-4 -21 -62 -53 -46 3 -44\n7\n-34 8 -23 -40 -58 -4 2",
+    "output": "-23\r\n-1\r\n-2"
+  }
+]

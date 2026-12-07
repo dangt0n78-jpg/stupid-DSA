@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n2\n5",
+    "output": "1 10\n1 10 11 100 101"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "5\n4\n3\n2\n7\n4",
+    "output": "1 10 11 100 \r\n1 10 11 \r\n1 10 \r\n1 10 11 100 101 110 111 \r\n1 10 11 100"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "4\n8\n7\n5\n8",
+    "output": "1 10 11 100 101 110 111 1000 \r\n1 10 11 100 101 110 111 \r\n1 10 11 100 101 \r\n1 10 11 100 101 110 111 1000"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "2\n7\n3",
+    "output": "1 10 11 100 101 110 111 \r\n1 10 11"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "3\n2\n5\n4",
+    "output": "1 10 \r\n1 10 11 100 101 \r\n1 10 11 100"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "3\n5\n3\n5",
+    "output": "1 10 11 100 101 \r\n1 10 11 \r\n1 10 11 100 101"
+  }
+]

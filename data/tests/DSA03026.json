@@ -1,0 +1,50 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "3 20",
+    "output": "299 992"
+  },
+  {
+    "label": "Ví dụ 2",
+    "isSample": true,
+    "input": "2 900",
+    "output": "-1 -1"
+  },
+  {
+    "label": "Ví dụ 3",
+    "isSample": true,
+    "input": "3 0",
+    "output": "-1 -1"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "3 21",
+    "output": "399 993"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "4 20",
+    "output": "1199 9920"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "5 23",
+    "output": "10499 99500"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "6 40",
+    "output": "139999 999940"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "8 27",
+    "output": "10000899 99900000"
+  }
+]

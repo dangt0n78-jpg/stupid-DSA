@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "1\nCOW 8",
+    "output": "C"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "2\nFGAEG 164\nBFHDF 74",
+    "output": "A\r\nB"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "4\nCEAF 191\nDFDAB 119\nDECGC 94\nBGAEBC 112",
+    "output": "A\r\nB\r\nE\r\nG"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "2\nCAF 19\nHBFDHA 57",
+    "output": "A\r\nH"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "4\nCBBFEE 184\nHBH 68\nDFDDGA 75\nCCGFD 76",
+    "output": "E\r\nB\r\nD\r\nG"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "2\nAGBAG 50\nGEA 5",
+    "output": "B\r\nG"
+  }
+]

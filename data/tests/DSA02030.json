@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "D 2",
+    "output": "AA\nAB\nAC\nAD\nBB\nBC\nBD\nCC\nCD\nDD"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "C 2",
+    "output": "AA\r\nAB\r\nAC\r\nBB\r\nBC\r\nCC"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "E 2",
+    "output": "AA\r\nAB\r\nAC\r\nAD\r\nAE\r\nBB\r\nBC\r\nBD\r\nBE\r\nCC\r\nCD\r\nCE\r\nDD\r\nDE\r\nEE"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "D 3",
+    "output": "AAA\r\nAAB\r\nAAC\r\nAAD\r\nABB\r\nABC\r\nABD\r\nACC\r\nACD\r\nADD\r\nBBB\r\nBBC\r\nBBD\r\nBCC\r\nBCD\r\nBDD\r\nCCC\r\nCCD\r\nCDD\r\nDDD"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "F 2",
+    "output": "AA\r\nAB\r\nAC\r\nAD\r\nAE\r\nAF\r\nBB\r\nBC\r\nBD\r\nBE\r\nBF\r\nCC\r\nCD\r\nCE\r\nCF\r\nDD\r\nDE\r\nDF\r\nEE\r\nEF\r\nFF"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "E 3",
+    "output": "AAA\r\nAAB\r\nAAC\r\nAAD\r\nAAE\r\nABB\r\nABC\r\nABD\r\nABE\r\nACC\r\nACD\r\nACE\r\nADD\r\nADE\r\nAEE\r\nBBB\r\nBBC\r\nBBD\r\nBBE\r\nBCC\r\nBCD\r\nBCE\r\nBDD\r\nBDE\r\nBEE\r\nCCC\r\nCCD\r\nCCE\r\nCDD\r\nCDE\r\nCEE\r\nDDD\r\nDDE\r\nDEE\r\nEEE"
+  }
+]

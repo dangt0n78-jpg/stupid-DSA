@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "5 3",
+    "output": "5\nAAABA\nAAABB\nABAAA\nBAAAB\nBBAAA"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "5 4",
+    "output": "2\r\nAAAAB\r\nBAAAA"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "6 3",
+    "output": "12\r\nAAABAA\r\nAAABAB\r\nAAABBA\r\nAAABBB\r\nAABAAA\r\nABAAAB\r\nABBAAA\r\nBAAABA\r\nBAAABB\r\nBABAAA\r\nBBAAAB\r\nBBBAAA"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "7 6",
+    "output": "2\r\nAAAAAAB\r\nBAAAAAA"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "10 6",
+    "output": "28\r\nAAAAAABAAA\r\nAAAAAABAAB\r\nAAAAAABABA\r\nAAAAAABABB\r\nAAAAAABBAA\r\nAAAAAABBAB\r\nAAAAAABBBA\r\nAAAAAABBBB\r\nAAABAAAAAA\r\nAABAAAAAAB\r\nAABBAAAAAA\r\nABAAAAAABA\r\nABAAAAAABB\r\nABABAAAAAA\r\nABBAAAAAAB\r\nABBBAAAAAA\r\nBAAAAAABAA\r\nBAAAAAABAB\r\nBAAAAAABBA\r\nBAAAAAABBB\r\nBAABAAAAAA\r\nBABAAAAAAB\r\nBABBAAAAAA\r\nBBAAAAAABA\r\nBBAAAAAABB\r\nBBABAAAAAA\r\nBBBAAAAAAB\r\nBBBBAAAAAA"
+  }
+]

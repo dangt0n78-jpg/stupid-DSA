@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "1\n4 2",
+    "output": "AB\nAC\nAD\nBC\nBD\nCD"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "5\n3 1\n5 3\n5 4\n5 3\n4 3",
+    "output": "A\r\nB\r\nC\r\nABC\r\nABD\r\nABE\r\nACD\r\nACE\r\nADE\r\nBCD\r\nBCE\r\nBDE\r\nCDE\r\nABCD\r\nABCE\r\nABDE\r\nACDE\r\nBCDE\r\nABC\r\nABD\r\nABE\r\nACD\r\nACE\r\nADE\r\nBCD\r\nBCE\r\nBDE\r\nCDE\r\nABC\r\nABD\r\nACD\r\nBCD"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "2\n7 4\n7 2",
+    "output": "ABCD\r\nABCE\r\nABCF\r\nABCG\r\nABDE\r\nABDF\r\nABDG\r\nABEF\r\nABEG\r\nABFG\r\nACDE\r\nACDF\r\nACDG\r\nACEF\r\nACEG\r\nACFG\r\nADEF\r\nADEG\r\nADFG\r\nAEFG\r\nBCDE\r\nBCDF\r\nBCDG\r\nBCEF\r\nBCEG\r\nBCFG\r\nBDEF\r\nBDEG\r\nBDFG\r\nBEFG\r\nCDEF\r\nCDEG\r\nCDFG\r\nCEFG\r\nDEFG\r\nAB\r\nAC\r\nAD\r\nAE\r\nAF\r\nAG\r\nBC\r\nBD\r\nBE\r\nBF\r\nBG\r\nCD\r\nCE\r\nCF\r\nCG\r\nDE\r\nDF\r\nDG\r\nEF\r\nEG\r\nFG"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "2\n5 1\n4 2",
+    "output": "A\r\nB\r\nC\r\nD\r\nE\r\nAB\r\nAC\r\nAD\r\nBC\r\nBD\r\nCD"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "3\n4 2\n5 3\n5 1",
+    "output": "AB\r\nAC\r\nAD\r\nBC\r\nBD\r\nCD\r\nABC\r\nABD\r\nABE\r\nACD\r\nACE\r\nADE\r\nBCD\r\nBCE\r\nBDE\r\nCDE\r\nA\r\nB\r\nC\r\nD\r\nE"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "5\n4 3\n4 4\n6 2\n5 3\n4 1",
+    "output": "ABC\r\nABD\r\nACD\r\nBCD\r\nABCD\r\nAB\r\nAC\r\nAD\r\nAE\r\nAF\r\nBC\r\nBD\r\nBE\r\nBF\r\nCD\r\nCE\r\nCF\r\nDE\r\nDF\r\nEF\r\nABC\r\nABD\r\nABE\r\nACD\r\nACE\r\nADE\r\nBCD\r\nBCE\r\nBDE\r\nCDE\r\nA\r\nB\r\nC\r\nD"
+  }
+]

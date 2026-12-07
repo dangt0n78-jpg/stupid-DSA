@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "4\n6*3+2-(6-4/2)\n100+99*22\n6*((4*3)+5)\n1-2",
+    "output": "16\n2278\n102\n-1"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "3\n9*((3*3)+3)\n930+99*62\n2-4",
+    "output": "108\r\n7068\r\n-2"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "3\n432+52*44\n6*9+2-(9-4/6)\n0-6",
+    "output": "2720\r\n47\r\n-6"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "4\n5*3+4-(4-2/9)\n0*((0*0)+3)\n544+05*96\n109+49*06",
+    "output": "15\r\n0\r\n1024\r\n403"
+  }
+]

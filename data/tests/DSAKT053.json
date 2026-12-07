@@ -1,0 +1,20 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n144615\n4976135\n44\n88",
+    "output": "4\n0"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "2\n44\n88\n44\n88",
+    "output": "0\r\n0"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "1\n44\n88",
+    "output": "0"
+  }
+]

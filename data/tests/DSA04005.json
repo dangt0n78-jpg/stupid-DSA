@@ -1,0 +1,14 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n6 4\n8 19",
+    "output": "A\nB"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "2\n10 21\n10 8",
+    "output": "B\r\nB"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\nAGGTAB\nGXTXAYB\nAA\nBB",
+    "output": "4\n0"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "2\nDHEFFBEGE\nGGBBHCDHBFC\nHFDDFGBFBHB\nHFHGCHCHCFBD",
+    "output": "3\r\n5"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "4\nEACFFHGHHC\nBHHDHHBBHEAECCE\nDGFDFCCCG\nCEGBHGADBAFEB\nFHGB\nFHFDGGD\nDABGDCBEAEG\nDBGH",
+    "output": "4\r\n3\r\n3\r\n3"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "3\nBBFDAB\nBHEGF\nBCDFEBBHCAEHGH\nGCEGFHEBFEFCC\nHHHEHC\nEAFD",
+    "output": "2\r\n5\r\n1"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "3\nBAAFHHEHCCE\nDABBHCFBEEADC\nGBHHEA\nDFGAG\nHAEEGBEAHFCGGGF\nADDEGABFA",
+    "output": "4\r\n2\r\n5"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "2\nHBDG\nAFEADFBAFB\nCFFGCDFGCAHGC\nABGHGE",
+    "output": "1\r\n3"
+  }
+]

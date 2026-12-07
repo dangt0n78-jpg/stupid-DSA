@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "1\n12\n-15 5 L -15 6 R 5 -8 L 5 1 R -8 2 L -8 -3 R 6 3 L 6 9 R 9 0 R 0 4 L 0 -1 R -1 10 L",
+    "output": "27"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "2\n5\n5 68 R 5 66 L 68 195 R 68 183 L 183 11 R\n3\n8 120 L 120 114 L 120 119 R",
+    "output": "457\r\n353"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "3\n3\n4 98 L 98 27 L 4 45 R\n5\n12 80 L 80 142 L 80 161 R 142 62 L 142 37 R\n10\n1 138 L 138 46 R 46 82 L 46 56 R 56 78 R 1 143 R 82 129 R 56 92 L 138 41 L 41 38 R",
+    "output": "174\r\n445\r\n539"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "3\n3\n10 186 L 186 71 R 186 133 L\n10\n9 99 R 99 40 R 40 51 R 40 95 L 99 77 L 77 26 L 51 125 L 77 115 R 115 8 R 9 128 L\n11\n18 76 R 76 74 L 74 96 L 74 78 R 96 59 L 59 42 R 42 1 R 1 63 R 78 181 R 18 148 L 76 93 R",
+    "output": "390\r\n515\r\n594"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "2\n7\n6 182 R 6 178 L 178 107 L 182 12 R 107 194 R 12 127 L 107 149 L\n11\n5 14 R 14 121 L 14 106 R 121 7 R 121 37 L 37 93 L 37 164 R 93 119 R 93 46 L 164 171 L 119 192 L",
+    "output": "806\r\n776"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "2\n11\n12 6 L 6 20 R 12 76 R 76 117 L 117 174 L 6 45 L 117 65 R 174 199 R 20 160 L 76 330 R 199 78 R\n8\n7 64 L 7 143 R 143 11 R 11 130 L 143 110 L 110 39 R 64 23 L 23 13 L",
+    "output": "974\r\n433"
+  }
+]

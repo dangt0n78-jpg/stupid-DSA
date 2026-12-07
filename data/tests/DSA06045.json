@@ -1,0 +1,44 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "7\nBABBAAB",
+    "output": "13"
+  },
+  {
+    "label": "Ví dụ 2",
+    "isSample": true,
+    "input": "6\nBAABBA",
+    "output": "8"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "9\nAAABAABAA",
+    "output": "27"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "6\nABABBB",
+    "output": "10"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "9\nAAAAABAAB",
+    "output": "27"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "8\nBBBBAAAB",
+    "output": "19"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "3\nBBA",
+    "output": "1"
+  }
+]
