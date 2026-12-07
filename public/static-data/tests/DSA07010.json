@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n*+AB-CD\n*-A/BC-/AKL",
+    "output": "AB+CD-*\nABC/-AK/L-*"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "4\n*+DD-LK\n*+KD-DB\n*-K/LD-/CCL\n*+DD-BK",
+    "output": "DD+LK-*\r\nKD+DB-*\r\nKLD/-CC/L-*\r\nDD+BK-*"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "2\n*-A/KA-/KAL\n*-A/KC-/BBB",
+    "output": "AKA/-KA/L-*\r\nAKC/-BB/B-*"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "3\n*+DC-AK\n*+DD-DK\n*+KK-LL",
+    "output": "DC+AK-*\r\nDD+DK-*\r\nKK+LL-*"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "2\n*+AK-CA\n*+KK-DL",
+    "output": "AK+CA-*\r\nKK+DL-*"
+  }
+]

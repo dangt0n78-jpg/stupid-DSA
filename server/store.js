@@ -18,6 +18,7 @@ const DEFAULT_DATA = {
   drafts: {},
   bookmarks: [],
   notes: {},
+  learnedLessons: [],
 };
 
 let cache = null;
@@ -35,6 +36,7 @@ function loadStore() {
         drafts: parsed.drafts || {},
         bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
         notes: parsed.notes || {},
+        learnedLessons: Array.isArray(parsed.learnedLessons) ? parsed.learnedLessons : [],
       };
       return cache;
     }
@@ -126,6 +128,19 @@ function toggleBookmark(problemCode) {
   return store.bookmarks.includes(problemCode);
 }
 
+function toggleLearnedLesson(lessonId) {
+  const store = loadStore();
+  if (!Array.isArray(store.learnedLessons)) store.learnedLessons = [];
+  const idx = store.learnedLessons.indexOf(lessonId);
+  if (idx >= 0) {
+    store.learnedLessons.splice(idx, 1);
+  } else {
+    store.learnedLessons.push(lessonId);
+  }
+  saveStore();
+  return store.learnedLessons;
+}
+
 function saveNote(problemCode, note) {
   const store = loadStore();
   if (!note || !note.trim()) {
@@ -146,6 +161,7 @@ function replaceAllData(imported) {
     drafts: imported.drafts || {},
     bookmarks: Array.isArray(imported.bookmarks) ? imported.bookmarks : [],
     notes: imported.notes || {},
+    learnedLessons: Array.isArray(imported.learnedLessons) ? imported.learnedLessons : [],
   };
   saveStore();
   return cache;
@@ -160,6 +176,7 @@ module.exports = {
   saveDraft,
   getDraft,
   toggleBookmark,
+  toggleLearnedLesson,
   saveNote,
   replaceAllData,
 };

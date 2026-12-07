@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="refresh" content="0; url=./" />
+    <title>CodePTIT — Đang chuyển hướng...</title>
+    <script>
+      (function () {
+        var segs = window.location.pathname.split('/').filter(Boolean);
+        var base = segs.length > 0 ? '/' + segs[0] + '/' : '/';
+        window.location.replace(base + (window.location.hash || '#/'));
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

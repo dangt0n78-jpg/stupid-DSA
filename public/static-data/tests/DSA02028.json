@@ -1,0 +1,44 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "3 2\n-2 0 -2",
+    "output": "2"
+  },
+  {
+    "label": "Ví dụ 2",
+    "isSample": true,
+    "input": "3 2\n1 2 3",
+    "output": "1"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "6 2\n2 1 0 -1 1 1",
+    "output": "2"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "4 2\n1 0 -1 -2",
+    "output": "0"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "4 2\n2 2 3 2",
+    "output": "0"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "7 2\n3 1 3 3 3 0 -1",
+    "output": "0"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "7 2\n1 0 -1 2 0 3 -2",
+    "output": "0"
+  }
+]

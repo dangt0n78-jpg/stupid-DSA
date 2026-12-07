@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "4",
+    "output": "0 0 0 0\n0 1 1 0\n1 0 0 1\n1 1 1 1"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "2",
+    "output": "0 0 \r\n1 1"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "3",
+    "output": "0 0 0 \r\n0 1 0 \r\n1 0 1 \r\n1 1 1"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "5",
+    "output": "0 0 0 0 0 \r\n0 0 1 0 0 \r\n0 1 0 1 0 \r\n0 1 1 1 0 \r\n1 0 0 0 1 \r\n1 0 1 0 1 \r\n1 1 0 1 1 \r\n1 1 1 1 1"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "6",
+    "output": "0 0 0 0 0 0 \r\n0 0 1 1 0 0 \r\n0 1 0 0 1 0 \r\n0 1 1 1 1 0 \r\n1 0 0 0 0 1 \r\n1 0 1 1 0 1 \r\n1 1 0 0 1 1 \r\n1 1 1 1 1 1"
+  }
+]

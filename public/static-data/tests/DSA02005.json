@@ -1,0 +1,20 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2  \nAB\nABC",
+    "output": "AB BA\nABC ACB BAC BCA CAB CBA"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "3\nBB\nBA\nAA",
+    "output": "BB BB \r\nBA AB \r\nAA AA"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "3\nAB\nBA\nBA",
+    "output": "AB BA \r\nBA AB \r\nBA AB"
+  }
+]

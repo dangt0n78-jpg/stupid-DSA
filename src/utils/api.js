@@ -1,7 +1,29 @@
-const API_BASE = '/api';
+import { staticApi } from './staticEngine';
 
-async function request(url, options = {}) {
-  const res = await fetch(`${API_BASE}${url}`, {
+let detectedMode = null; // 'local' | 'static'
+
+async function detectMode() {
+  if (detectedMode) return detectedMode;
+  try {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 1600);
+    const res = await fetch('./api/meta', { signal: ctrl.signal });
+    clearTimeout(timer);
+    const ct = res.headers.get('content-type') || '';
+    if (res.ok && ct.includes('application/json')) {
+      const json = await res.json();
+      if (json && typeof json.totalProblems === 'number') {
+        detectedMode = 'local';
+        return detectedMode;
+      }
+    }
+  } catch (_) {}
+  detectedMode = 'static';
+  return detectedMode;
+}
+
+async function requestLocal(url, options = {}) {
+  const res = await fetch(`./api${url}`, {
     headers: { 'Content-Type': 'application/json', ...(options.headers || {}) },
     ...options,
   });
@@ -12,24 +34,87 @@ async function request(url, options = {}) {
   return data;
 }
 
+async function call(localFn, staticFn) {
+  const mode = await detectMode();
+  return mode === 'local' ? localFn() : staticFn();
+}
+
 export const api = {
-  getMeta: () => request('/meta'),
-  getProblems: () => request('/problems'),
-  getProblem: (code) => request(`/problems/${encodeURIComponent(code)}`),
-  getSolution: (code) => request(`/problems/${encodeURIComponent(code)}/solution`),
-  runCode: (payload) => request('/run', { method: 'POST', body: JSON.stringify(payload) }),
-  submitCode: (payload) => request('/submit', { method: 'POST', body: JSON.stringify(payload) }),
+  getMode: () => detectMode(),
+  getMeta: () => call(() => requestLocal('/meta'), () => staticApi.getMeta()),
+  getProblems: () => call(() => requestLocal('/problems'), () => staticApi.getProblems()),
+  getProblem: (code) =>
+    call(
+      () => requestLocal(`/problems/${encodeURIComponent(code)}`),
+      () => staticApi.getProblem(code)
+    ),
+  getSolution: (code) =>
+    call(
+      () => requestLocal(`/problems/${encodeURIComponent(code)}/solution`),
+      () => staticApi.getSolution(code)
+    ),
+  runCode: (payload) =>
+    call(
+      () => requestLocal('/run', { method: 'POST', body: JSON.stringify(payload) }),
+      () => staticApi.runCode(payload)
+    ),
+  submitCode: (payload) =>
+    call(
+      () => requestLocal('/submit', { method: 'POST', body: JSON.stringify(payload) }),
+      () => staticApi.submitCode(payload)
+    ),
   getSubmissions: (params = {}) => {
     const qs = new URLSearchParams(params).toString();
-    return request(`/submissions${qs ? `?${qs}` : ''}`);
+    return call(
+      () => requestLocal(`/submissions${qs ? `?${qs}` : ''}`),
+      () => staticApi.getSubmissions(params)
+    );
   },
-  getSubmission: (id) => request(`/submissions/${id}`),
-  saveDraft: (payload) => request('/drafts', { method: 'POST', body: JSON.stringify(payload) }),
-  toggleBookmark: (code) => request(`/bookmarks/${encodeURIComponent(code)}`, { method: 'POST' }),
+  getSubmission: (id) =>
+    call(() => requestLocal(`/submissions/${id}`), () => staticApi.getSubmission(id)),
+  saveDraft: (payload) =>
+    call(
+      () => requestLocal('/drafts', { method: 'POST', body: JSON.stringify(payload) }),
+      () => staticApi.saveDraft(payload)
+    ),
+  toggleBookmark: (code) =>
+    call(
+      () => requestLocal(`/bookmarks/${encodeURIComponent(code)}`, { method: 'POST' }),
+      () => staticApi.toggleBookmark(code)
+    ),
+  toggleLearnedLesson: (lessonId) =>
+    call(
+      () => requestLocal(`/learn/${encodeURIComponent(lessonId)}`, { method: 'POST' }),
+      () => staticApi.toggleLearnedLesson(lessonId)
+    ),
   saveNote: (code, note) =>
-    request(`/notes/${encodeURIComponent(code)}`, { method: 'POST', body: JSON.stringify({ note }) }),
-  updateProfile: (patch) => request('/profile', { method: 'PATCH', body: JSON.stringify(patch) }),
-  importProgress: (data) => request('/import', { method: 'POST', body: JSON.stringify(data) }),
+    call(
+      () => requestLocal(`/notes/${encodeURIComponent(code)}`, { method: 'POST', body: JSON.stringify({ note }) }),
+      () => staticApi.saveNote(code, note)
+    ),
+  updateProfile: (patch) =>
+    call(
+      () => requestLocal('/profile', { method: 'PATCH', body: JSON.stringify(patch) }),
+      () => staticApi.updateProfile(patch)
+    ),
+  exportProgress: async () => {
+    const mode = await detectMode();
+    const data = mode === 'local' ? await requestLocal('/export') : await staticApi.exportProgress();
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'codeptit_dsa_progress.json';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+  },
+  importProgress: (data) =>
+    call(
+      () => requestLocal('/import', { method: 'POST', body: JSON.stringify(data) }),
+      () => staticApi.importProgress(data)
+    ),
 };
 
 export function normalizeVietnamese(str) {

@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n5 5\n..S..\n****.\nT....\n****.\n.....\n5 5\nS....\n****.\n.....\n.****\n..T..",
+    "output": "YES\nNO"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "3\n7 4\nS..*\n*...\n....\n...*\n*.*.\n***.\n..*T\n4 7\nS**....\n*......\n.*...*.\n*..***T\n5 6\nS...*.\n*.....\n.*.**.\n.*....\n.**..T",
+    "output": "NO\r\nNO\r\nNO"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "2\n4 4\nS*..\n...*\n.*..\n.*.T\n6 4\nS.*.\n..*.\n*...\n*...\n*..*\n...T",
+    "output": "NO\r\nYES"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "2\n5 7\nS*.**..\n...*..*\n..**...\n..*.*..\n...*..T\n4 7\nS.*...*\n.*.....\n.**..**\n....**T",
+    "output": "NO\r\nNO"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "3\n4 5\nS**..\n**.*.\n..*.*\n....T\n7 7\nS......\n.......\n....*..\n*.**.*.\n*......\n*.*..*.\n.*..*.T\n6 7\nS*...*.\n.*.*...\n..*....\n..*..*.\n.*.....\n*...*.T",
+    "output": "NO\r\nYES\r\nNO"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "3\n4 6\nS...*.\n..*...\n..**..\n..**.T\n6 7\nS*...*.\n*..*...\n.*.....\n...*...\n...*.*.\n*.....T\n4 4\nS..*\n..*.\n*...\n...T",
+    "output": "NO\r\nNO\r\nYES"
+  }
+]

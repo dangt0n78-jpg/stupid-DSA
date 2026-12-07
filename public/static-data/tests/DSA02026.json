@@ -1,0 +1,8 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n?0 ? 12 = 28\n40 / ?3 = ??",
+    "output": "40 - 12 = 28\nWRONG PROBLEM!"
+  }
+]

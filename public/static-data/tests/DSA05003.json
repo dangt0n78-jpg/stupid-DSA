@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n5 8 13\ngeeks geeksfor geeksforgeeks\n7 6 5\nabcd1e2 bc12ea bd1ea",
+    "output": "5\n3"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "2\n5 10 7\nbaadc beaebddece aeaacea\n6 4 6\nbcdeda cadd bebdaa",
+    "output": "2\r\n1"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "3\n7 7 4\necbbeda cedbacd acdb\n6 5 9\needeab bbbca caddbdacd\n9 9 10\nbaebdcdba aacbedccd bccecacacc",
+    "output": "2\r\n1\r\n3"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "2\n9 6 6\neadbaebca aceeed ebbaad\n4 4 9\nbebc aaad aeabeebbc",
+    "output": "2\r\n0"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "3\n6 10 10\neebbdc abbdadadbe cdcacaeecb\n9 9 5\naeccddddc cbebbcbea adeae\n10 6 10\ncecaeadaaa eeeaac ebaccedecd",
+    "output": "1\r\n1\r\n2"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "3\n5 6 9\nbaebe aeabba bcdacebce\n9 7 5\naecdebcad ddbceca cbcba\n4 6 7\nbddd ebacbe adbbdba",
+    "output": "3\r\n3\r\n1"
+  }
+]

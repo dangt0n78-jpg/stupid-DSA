@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "<<PI<T>>Ta-",
+    "output": "PTIT"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "ABC-DE",
+    "output": "ABDE"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "<<A>B<C-",
+    "output": "AB"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "PTIT<<DSA>>-2026",
+    "output": "PTDSAI2026"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "a<b<c<d--e>f",
+    "output": "ecfba"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "---hello<<<world",
+    "output": "heworldllo"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "4\n5 7 3 2",
+    "output": "Buoc 0: 5\nBuoc 1: 5 7\nBuoc 2: 3 5 7\nBuoc 3: 2 3 5 7"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "8\n11 14 18 5 21 17 10 16",
+    "output": "Buoc 0: 11 \r\nBuoc 1: 11 14 \r\nBuoc 2: 11 14 18 \r\nBuoc 3: 5 11 14 18 \r\nBuoc 4: 5 11 14 18 21 \r\nBuoc 5: 5 11 14 17 18 21 \r\nBuoc 6: 5 10 11 14 17 18 21 \r\nBuoc 7: 5 10 11 14 16 17 18 21"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "3\n7 10 16",
+    "output": "Buoc 0: 7 \r\nBuoc 1: 7 10 \r\nBuoc 2: 7 10 16"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "3\n5 16 12",
+    "output": "Buoc 0: 5 \r\nBuoc 1: 5 16 \r\nBuoc 2: 5 12 16"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "3\n3 16 19",
+    "output": "Buoc 0: 3 \r\nBuoc 1: 3 16 \r\nBuoc 2: 3 16 19"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "5\n12 2 21 10 20",
+    "output": "Buoc 0: 12 \r\nBuoc 1: 2 12 \r\nBuoc 2: 2 12 21 \r\nBuoc 3: 2 10 12 21 \r\nBuoc 4: 2 10 12 20 21"
+  }
+]

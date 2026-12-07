@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n4\n1 0 0 0\n1 1 0 1 \n0 1 0 0 \n1 1 1 1\n5\n1 0 0 0 0\n1 1 1 1 1\n1 1 0 0 1\n0 1 1 1 1\n0 0 0 1 1",
+    "output": "DRDDRR\nDDRDRRDR DDRDRRRD DRDDRRDR DRDDRRRD DRRRRDDD"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "3\n5\n1 1 0 1 1\n1 1 1 1 1\n0 1 1 0 1\n1 0 1 0 1\n1 1 1 1 1\n5\n1 1 1 1 1\n1 0 1 0 1\n1 1 1 1 1\n1 1 1 1 1\n1 1 1 1 1\n4\n1 1 1 1\n1 1 1 1\n1 1 1 1\n1 0 1 1",
+    "output": "DRDRDDRR DRRDDDRR DRRRRDDD RDDRDDRR RDRDDDRR RDRRRDDD \r\nDDDDRRRR DDDRDRRR DDDRRDRR DDDRRRDR DDDRRRRD DDRDDRRR DDRDRDRR DDRDRRDR DDRDRRRD DDRRDDRR DDRRDRDR DDRRDRRD DDRRRDDR DDRRRDRD DDRRRRDD RRDDDDRR RRDDDRDR RRDDDRRD RRDDRDDR RRDDRDRD RRDDRRDD RRRRDDDD \r\nDDRRDR DDRRRD DRDRDR DRDRRD DRRDDR DRRDRD DRRRDD RDDRDR RDDRRD RDRDDR RDRDRD RDRRDD RRDDDR RRDDRD RRDRDD RRRDDD"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "2\n4\n1 1 0 1\n1 1 1 1\n1 0 1 0\n0 1 1 1\n3\n1 1 1\n1 1 1\n1 1 1",
+    "output": "DRRDDR RDRDDR \r\nDDRR DRDR DRRD RDDR RDRD RRDD"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "3\n5\n1 1 1 1 1\n1 1 1 1 1\n0 1 1 1 1\n1 1 0 1 1\n1 1 1 0 1\n4\n1 1 0 1\n1 1 1 0\n0 0 0 1\n1 0 1 1\n3\n1 1 1\n1 0 0\n1 1 1",
+    "output": "DRDRRDRD DRDRRRDD DRRDRDRD DRRDRRDD DRRRDDRD DRRRDRDD DRRRRDDD RDDRRDRD RDDRRRDD RDRDRDRD RDRDRRDD RDRRDDRD RDRRDRDD RDRRRDDD RRDDRDRD RRDDRRDD RRDRDDRD RRDRDRDD RRDRRDDD RRRDDDRD RRRDDRDD RRRDRDDD RRRRDDDD \r\n-1\r\nDDRR"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "3\n4\n1 1 1 1\n0 1 1 1\n1 1 1 0\n1 1 1 1\n4\n1 1 1 1\n0 0 0 0\n0 1 0 1\n1 1 1 1\n4\n1 1 1 1\n1 0 1 1\n0 1 1 0\n1 1 0 1",
+    "output": "RDDDRR RDDRDR RDRDDR RRDDDR \r\n-1\r\n-1"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "2\n5\n1 1 1 1 1\n1 1 1 1 1\n1 1 0 1 1\n1 0 1 1 0\n0 1 1 1 1\n5\n1 1 1 1 1\n1 0 1 0 1\n0 1 0 1 0\n1 1 1 1 0\n1 1 1 1 1",
+    "output": "DRRRDDDR RDRRDDDR RRDRDDDR RRRDDDDR \r\n-1"
+  }
+]

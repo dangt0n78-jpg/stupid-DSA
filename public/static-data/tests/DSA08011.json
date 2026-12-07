@@ -1,0 +1,8 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "1\n8 TOON  PLEA\nPOON TOON PLEE SAME  POIE  PLEA  PLIE  POIN",
+    "output": "7"
+  }
+]

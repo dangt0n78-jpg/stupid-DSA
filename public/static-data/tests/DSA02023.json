@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "6 2\nDONG TAY NAM BAC TAY BAC",
+    "output": "BAC DONG\nBAC NAM\nBAC TAY\nDONG NAM\nDONG TAY\nNAM TAY"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "6 3\nBINH HA DUNG CHI BINH EM",
+    "output": "BINH CHI DUNG \r\nBINH CHI EM \r\nBINH CHI HA \r\nBINH DUNG EM \r\nBINH DUNG HA \r\nBINH EM HA \r\nCHI DUNG EM \r\nCHI DUNG HA \r\nCHI EM HA \r\nDUNG EM HA"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "8 3\nEM HA HA AN DUNG EM CHI EM",
+    "output": "AN CHI DUNG \r\nAN CHI EM \r\nAN CHI HA \r\nAN DUNG EM \r\nAN DUNG HA \r\nAN EM HA \r\nCHI DUNG EM \r\nCHI DUNG HA \r\nCHI EM HA \r\nDUNG EM HA"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "5 2\nAN AN EM KHANH KHANH",
+    "output": "AN EM \r\nAN KHANH \r\nEM KHANH"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "5 3\nAN DUNG HA DUNG AN",
+    "output": "AN DUNG HA"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "9 2\nGIANG GIANG CHI CHI KHANH BINH KHANH AN KHANH",
+    "output": "AN BINH \r\nAN CHI \r\nAN GIANG \r\nAN KHANH \r\nBINH CHI \r\nBINH GIANG \r\nBINH KHANH \r\nCHI GIANG \r\nCHI KHANH \r\nGIANG KHANH"
+  }
+]

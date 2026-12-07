@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\nAB+CD-*\nABC/-AK/L-*",
+    "output": "*+AB-CD\n*-A/BC-/AKL"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "2\nDD+AB-*\nABC/-AL/K-*",
+    "output": "*+DD-AB\r\n*-A/BC-/ALK"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "4\nCCD/-AD/A-*\nBCA/-LL/L-*\nCB+LC-*\nDA+LK-*",
+    "output": "*-C/CD-/ADA\r\n*-B/CA-/LLL\r\n*+CB-LC\r\n*+DA-LK"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "2\nAB+CD-*AB+CD-*\nABC/-AK/L-*ABC/-AK/L-*",
+    "output": "*+AB-CD\r\n*-A/BC-/AKL"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "4\nAL+AL-*\nKK+BL-*\nDKB/-LK/L-*\nAB+AC-*",
+    "output": "*+AL-AL\r\n*+KK-BL\r\n*-D/KB-/LKL\r\n*+AB-AC"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "3\nBA+AK-*\nBDK/-BC/L-*\nCCA/-DB/C-*",
+    "output": "*+BA-AK\r\n*-B/DK-/BCL\r\n*-C/CA-/DBC"
+  }
+]

@@ -61,7 +61,7 @@
     "difficulty": 3,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho a<sub>i</sub>, c<sub>i</sub>, W, N (i =1, 2,..,N; N ≤ 100) là những số nguyên dương và tập hợp\n\n![download](/images/problems/img_01_163585339.png)\n\nHãy viết chương trình tìm phương án tối ưu XOPT =(x<sub>1</sub>,x<sub>2</sub>,..,x<sub>N</sub>) và giá trị tối ưu FOPT=F(XOPT) của hàm mục tiêu\n\n![download](/images/problems/img_02_163585512.png)\n\nDữ liệu vào cho bởi file data.in theo khuôn dạng sau:\n\n- Dòng đầu tiên ghi lại số tự nhiên N và W. Hai số được viết cách nhau một vài khoảng trống;\n- Dòng kế tiếp ghi lại N số cj (j=1,2,..,N). Hai số được viết cách nhau một vài khoảng trống;\n- Dòng kế tiếp ghi lại N số aj (j=1,2,..,N). Hai số được viết cách nhau một vài khoảng trống;\n\nGiá trị tối ưu FOPT và phương án XOPT tìm được sẽ liệt kê trên màn hình theo khuôn dạng:\n\n- Dòng đầu tiên ghi lại giá trị tối ưu FOPT;\n- Dòng kế tiếp ghi lại phương án tối ưu XOPT. Hai phần tử khác nhau của phương án tối ưu được viết cách nhau bởi một khoảng trống.",
+    "statement": "Cho a<sub>i</sub>, c<sub>i</sub>, W, N (i =1, 2,..,N; N ≤ 100) là những số nguyên dương và tập hợp\n\n![download](./images/problems/img_01_163585339.png)\n\nHãy viết chương trình tìm phương án tối ưu XOPT =(x<sub>1</sub>,x<sub>2</sub>,..,x<sub>N</sub>) và giá trị tối ưu FOPT=F(XOPT) của hàm mục tiêu\n\n![download](./images/problems/img_02_163585512.png)\n\nDữ liệu vào cho bởi file data.in theo khuôn dạng sau:\n\n- Dòng đầu tiên ghi lại số tự nhiên N và W. Hai số được viết cách nhau một vài khoảng trống;\n- Dòng kế tiếp ghi lại N số cj (j=1,2,..,N). Hai số được viết cách nhau một vài khoảng trống;\n- Dòng kế tiếp ghi lại N số aj (j=1,2,..,N). Hai số được viết cách nhau một vài khoảng trống;\n\nGiá trị tối ưu FOPT và phương án XOPT tìm được sẽ liệt kê trên màn hình theo khuôn dạng:\n\n- Dòng đầu tiên ghi lại giá trị tối ưu FOPT;\n- Dòng kế tiếp ghi lại phương án tối ưu XOPT. Hai phần tử khác nhau của phương án tối ưu được viết cách nhau bởi một khoảng trống.",
     "samples": [
       {
         "input": "4 10                \n6 5 3 7  \n5 4 6 5",
@@ -69,8 +69,8 @@
       }
     ],
     "images": [
-      "/images/problems/img_01_163585339.png",
-      "/images/problems/img_02_163585512.png"
+      "./images/problems/img_01_163585339.png",
+      "./images/problems/img_02_163585512.png"
     ],
     "hasImages": true,
     "fileInput": "data.in",
@@ -1001,7 +1001,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho một xâu s. Xâu F(s) được xác định bằng cách ghép xâu xâu s ban đầu với xâu s sau khi đã được quay vòng sang bên phải 1 kí tự (kí tự cuối cùng của s được chuyển lên đầu).\n\nThực hiện liên tiếp các bước cộng xâu như trên với xâu mới thu được, ta có được xâu X.\n\n![download](/images/problems/img_03_163589667.png)\n\nNhiệm vụ của bạn là hãy xác định kí tự thứ N trong xâu X là kí tự nào?\n\n\n\n**Input:** \nDòng đầu ghi số bộ test T (T<10). Mỗi bộ test gồm một xâu s có độ dài không vượt quá 30 kí tự và số nguyên N (1 ≤ N ≤ 10<sup>18</sup>).\n\n**Output:** \nVới mỗi bộ test ghi ra trên một dòng kí tự tìm được.\n\nGiải thích test: COW -> COWWCO -> COWWCOOCOWWC. Kí tự thứ 8 là ‘C’.",
+    "statement": "Cho một xâu s. Xâu F(s) được xác định bằng cách ghép xâu xâu s ban đầu với xâu s sau khi đã được quay vòng sang bên phải 1 kí tự (kí tự cuối cùng của s được chuyển lên đầu).\n\nThực hiện liên tiếp các bước cộng xâu như trên với xâu mới thu được, ta có được xâu X.\n\n![download](./images/problems/img_03_163589667.png)\n\nNhiệm vụ của bạn là hãy xác định kí tự thứ N trong xâu X là kí tự nào?\n\n\n\n**Input:** \nDòng đầu ghi số bộ test T (T<10). Mỗi bộ test gồm một xâu s có độ dài không vượt quá 30 kí tự và số nguyên N (1 ≤ N ≤ 10<sup>18</sup>).\n\n**Output:** \nVới mỗi bộ test ghi ra trên một dòng kí tự tìm được.\n\nGiải thích test: COW -> COWWCO -> COWWCOOCOWWC. Kí tự thứ 8 là ‘C’.",
     "samples": [
       {
         "input": "1\nCOW 8",
@@ -1009,7 +1009,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_03_163589667.png"
+      "./images/problems/img_03_163589667.png"
     ],
     "hasImages": true,
     "testCount": 6
@@ -4439,7 +4439,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho N cột, mỗi cột có chiều cao bằng H[i]. Bạn hãy tìm hình chữ nhật lớn nhất bị che phủ bởi các cột?\n\n<img width=\"279\" alt=\"download\" src=\"/images/problems/img_04_164464014.png\">\n\n**Input:** \n- Dòng đầu tiên là số lượng bộ test T (T ≤ 20).\n- Mỗi test bắt đầu bởi số nguyên N (N ≤ 100 000).\n- Dòng tiếp theo gồm N số nguyên H[i] (1 ≤ H[i] ≤ 10<sup>9</sup>).\n\n\n**Output:** \n- Với mỗi test, in ra diện tích hình chữ nhật lớn nhất tìm được.",
+    "statement": "Cho N cột, mỗi cột có chiều cao bằng H[i]. Bạn hãy tìm hình chữ nhật lớn nhất bị che phủ bởi các cột?\n\n<img width=\"279\" alt=\"download\" src=\"./images/problems/img_04_164464014.png\">\n\n**Input:** \n- Dòng đầu tiên là số lượng bộ test T (T ≤ 20).\n- Mỗi test bắt đầu bởi số nguyên N (N ≤ 100 000).\n- Dòng tiếp theo gồm N số nguyên H[i] (1 ≤ H[i] ≤ 10<sup>9</sup>).\n\n\n**Output:** \n- Với mỗi test, in ra diện tích hình chữ nhật lớn nhất tìm được.",
     "samples": [
       {
         "input": "2\n7\n6 2 5 4 5 1 6\n3\n2 2 2",
@@ -4447,7 +4447,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_04_164464014.png"
+      "./images/problems/img_04_164464014.png"
     ],
     "hasImages": true,
     "testCount": 6
@@ -4513,7 +4513,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Trong giấc mơ, Tí thấy mình bị lạc trên hòn đảo với cư dân xa lạ. Không biết làm việc gì, Tí đành phải hái dừa đem bán. Tí muốn làm một tấm biến cho quán hàng cửa mình. Lục tung khắp nơi, Tí kiếm được N miếng gỗ hình chữ nhật, mỗi miếng có chiều dài bằng A[i] và chiều rộng bằng 1. Tí đã ghép N miếng gỗ thành một tấm ván lớn, rồi thực hiện cắt các miếng gỗ để thu được tấm biển.\n\nTí muốn tấm biển quảng cáo của mình thật đặc biệt, nên Tí đã chọn nhất định nó sẽ là hình vuông. Không có eke, thước, dây, … nên Tí phải dựa vào các miếng gỗ ban đầu để căn nhát cưa. Việc cưa theo chiều dọc rất dễ dàng, nhưng theo chiều ngang, Tí chỉ có thể cưa theo một đường thẳng trùng với một cạnh của miếng gỗ nào đó.\n\nCác bạn hãy giúp Tí tính thử xem tấm biển quảng cáo của Tí có kích thước lớn nhất bằng bao nhiêu (kích thước ở đây là độ dài cạnh hình vuông).\n\n![download](/images/problems/img_05_164464958.jpg)\n\n**Input:** \nDòng đầu tiên là số lượng bộ test T (T ≤ 20). Mỗi test bắt đầu bởi số nguyên N (N ≤ 100 000). Dòng tiếp theo gồm N số nguyên A[i] (1 ≤ A[i] ≤ 10<sup>9</sup>).\n\n**Output:** \nVới mỗi test, in ra chiều dài cạnh của tấm biển. Nếu Tí không thể tạo thành tấm biển, in ra 0.",
+    "statement": "Trong giấc mơ, Tí thấy mình bị lạc trên hòn đảo với cư dân xa lạ. Không biết làm việc gì, Tí đành phải hái dừa đem bán. Tí muốn làm một tấm biến cho quán hàng cửa mình. Lục tung khắp nơi, Tí kiếm được N miếng gỗ hình chữ nhật, mỗi miếng có chiều dài bằng A[i] và chiều rộng bằng 1. Tí đã ghép N miếng gỗ thành một tấm ván lớn, rồi thực hiện cắt các miếng gỗ để thu được tấm biển.\n\nTí muốn tấm biển quảng cáo của mình thật đặc biệt, nên Tí đã chọn nhất định nó sẽ là hình vuông. Không có eke, thước, dây, … nên Tí phải dựa vào các miếng gỗ ban đầu để căn nhát cưa. Việc cưa theo chiều dọc rất dễ dàng, nhưng theo chiều ngang, Tí chỉ có thể cưa theo một đường thẳng trùng với một cạnh của miếng gỗ nào đó.\n\nCác bạn hãy giúp Tí tính thử xem tấm biển quảng cáo của Tí có kích thước lớn nhất bằng bao nhiêu (kích thước ở đây là độ dài cạnh hình vuông).\n\n![download](./images/problems/img_05_164464958.jpg)\n\n**Input:** \nDòng đầu tiên là số lượng bộ test T (T ≤ 20). Mỗi test bắt đầu bởi số nguyên N (N ≤ 100 000). Dòng tiếp theo gồm N số nguyên A[i] (1 ≤ A[i] ≤ 10<sup>9</sup>).\n\n**Output:** \nVới mỗi test, in ra chiều dài cạnh của tấm biển. Nếu Tí không thể tạo thành tấm biển, in ra 0.",
     "samples": [
       {
         "input": "4\n7\n5 2 4 3 3 1 4\n3\n2 2 2\n2\n6 6\n6\n5 5 5 5 3 1",
@@ -4521,7 +4521,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_05_164464958.jpg"
+      "./images/problems/img_05_164464958.jpg"
     ],
     "hasImages": true,
     "testCount": 6
@@ -4929,7 +4929,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "HEXGAME là một trò chơi xếp hình gồm 10 miếng ghép hình lục giác đều, trên mỗi miếng ghép được điền một số nguyên, có 8 miếng được điền số  từ 1 đến 8 và có hai miếng điền số 0. Các miếng liên kết với nhau tạo thành lưới tổ ong. Ban đầu các miếng ghép ở vị trí như hình vẽ. Tại mỗi bước, chọn một miếng ghép có đúng 6 miếng ghép kề cạnh làm tâm, rồi xoay một nấc 6 miếng ghép kề cạnh đó theo chiều kim đồng hồ. Như vậy chỉ có hai cách chọn tâm, đó là chọn tâm bên trái và chọn tâm bên phải.\n\n![download](/images/problems/img_06_165966213.png)\n\nYêu cầu: Cho một trạng thái của trò chơi (nhận được sau một dãy biến đổi từ trạng thái ban đầu), hãy tính số phép biến đổi ít nhất để đưa về trạng thái ban đầu.\n\n**Input:** \n- Dòng đầu ghi số bộ test (không quá 10). Mỗi bộ test gồm:\n  - Dòng đầu tiên chứa 3 số ở 3 miếng ghép dòng thứ nhất (thứ tự từ trái qua phải).\n  - Dòng thứ hai chứa 4 số ở 4 miếng ghép dòng thứ hai (thứ tự từ trái qua phải).\n  - Dòng thứ 3 chứa 3 số ở 3 miếng ghép dòng thứ ba (thứ tự từ trái qua phải).\n\n**Output:** \n- Với mỗi bộ test in ra một số nguyên là số phép biến đổi ít nhất để đưa được về trạng thái ban đầu.",
+    "statement": "HEXGAME là một trò chơi xếp hình gồm 10 miếng ghép hình lục giác đều, trên mỗi miếng ghép được điền một số nguyên, có 8 miếng được điền số  từ 1 đến 8 và có hai miếng điền số 0. Các miếng liên kết với nhau tạo thành lưới tổ ong. Ban đầu các miếng ghép ở vị trí như hình vẽ. Tại mỗi bước, chọn một miếng ghép có đúng 6 miếng ghép kề cạnh làm tâm, rồi xoay một nấc 6 miếng ghép kề cạnh đó theo chiều kim đồng hồ. Như vậy chỉ có hai cách chọn tâm, đó là chọn tâm bên trái và chọn tâm bên phải.\n\n![download](./images/problems/img_06_165966213.png)\n\nYêu cầu: Cho một trạng thái của trò chơi (nhận được sau một dãy biến đổi từ trạng thái ban đầu), hãy tính số phép biến đổi ít nhất để đưa về trạng thái ban đầu.\n\n**Input:** \n- Dòng đầu ghi số bộ test (không quá 10). Mỗi bộ test gồm:\n  - Dòng đầu tiên chứa 3 số ở 3 miếng ghép dòng thứ nhất (thứ tự từ trái qua phải).\n  - Dòng thứ hai chứa 4 số ở 4 miếng ghép dòng thứ hai (thứ tự từ trái qua phải).\n  - Dòng thứ 3 chứa 3 số ở 3 miếng ghép dòng thứ ba (thứ tự từ trái qua phải).\n\n**Output:** \n- Với mỗi bộ test in ra một số nguyên là số phép biến đổi ít nhất để đưa được về trạng thái ban đầu.",
     "samples": [
       {
         "input": "1\n1 0 2\n8 6 0 3\n7 5 4",
@@ -4937,7 +4937,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_06_165966213.png"
+      "./images/problems/img_06_165966213.png"
     ],
     "hasImages": true,
     "testCount": 4
@@ -5057,7 +5057,7 @@
     "difficulty": 3,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho một quân mã trên bàn cờ vua tại vị trí ST. Nhiệm vụ của bạn là hãy tìm số bước di chuyển ít nhất để đưa quân mã tới vị trí EN.\n\n![download](/images/problems/img_07_165969742.png)\n\n\n**Input:** \n- Dòng đầu tiên là số lượng bộ test T (T ≤ 20).\n- Mỗi test gồm 2 xâu dạng “xy” và “uv”, trong đó x, y là kí tự trong “abcdefgh” còn y, v là số thuộc 1, 2, 3, 4, 5, 6, 7, 8.\n\n**Output:** \n- Với mỗi test, in ra đáp án tìm được trên một dòng.",
+    "statement": "Cho một quân mã trên bàn cờ vua tại vị trí ST. Nhiệm vụ của bạn là hãy tìm số bước di chuyển ít nhất để đưa quân mã tới vị trí EN.\n\n![download](./images/problems/img_07_165969742.png)\n\n\n**Input:** \n- Dòng đầu tiên là số lượng bộ test T (T ≤ 20).\n- Mỗi test gồm 2 xâu dạng “xy” và “uv”, trong đó x, y là kí tự trong “abcdefgh” còn y, v là số thuộc 1, 2, 3, 4, 5, 6, 7, 8.\n\n**Output:** \n- Với mỗi test, in ra đáp án tìm được trên một dòng.",
     "samples": [
       {
         "input": "8\ne2 e4\na1 b2\nb2 c3\na1 h8\na1 h7\nh8 a1\nb1 c3\nf6 f6",
@@ -5065,7 +5065,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_07_165969742.png"
+      "./images/problems/img_07_165969742.png"
     ],
     "hasImages": true,
     "testCount": 6
@@ -5077,7 +5077,7 @@
     "difficulty": 3,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Có một chiếc bảng hình chữ nhật với 6 miếng ghép, trên mỗi miếng ghép được điền một số nguyên trong khoảng từ 1 đến 6. Tại mỗi bước, chọn một hình vuông (bên trái hoặc bên phải), rồi quay theo chiều kim đồng hồ.\n\n![download](/images/problems/img_08_165971824.png)\n\nYêu cầu: Cho một trạng thái của bảng, hãy tính số phép biến đổi ít nhất để đưa bảng đến trạng thái đích.\n\n**Input:** \n- Dòng đầu ghi số bộ test (không quá 10). Mỗi bộ test gồm hai dòng:\n  - Dòng đầu tiên chứa 6 số là trạng thái bảng ban đầu (thứ tự từ trái qua phải, dòng 1 tới dòng 2).\n  - Dòng thứ hai chứa 6 số là trạng thái bảng đích (thứ tự từ trái qua phải, dòng 1 tới dòng 2).\n\n**Output:** \n- Với mỗi test, in ra một số nguyên là đáp số của bài toán.",
+    "statement": "Có một chiếc bảng hình chữ nhật với 6 miếng ghép, trên mỗi miếng ghép được điền một số nguyên trong khoảng từ 1 đến 6. Tại mỗi bước, chọn một hình vuông (bên trái hoặc bên phải), rồi quay theo chiều kim đồng hồ.\n\n![download](./images/problems/img_08_165971824.png)\n\nYêu cầu: Cho một trạng thái của bảng, hãy tính số phép biến đổi ít nhất để đưa bảng đến trạng thái đích.\n\n**Input:** \n- Dòng đầu ghi số bộ test (không quá 10). Mỗi bộ test gồm hai dòng:\n  - Dòng đầu tiên chứa 6 số là trạng thái bảng ban đầu (thứ tự từ trái qua phải, dòng 1 tới dòng 2).\n  - Dòng thứ hai chứa 6 số là trạng thái bảng đích (thứ tự từ trái qua phải, dòng 1 tới dòng 2).\n\n**Output:** \n- Với mỗi test, in ra một số nguyên là đáp số của bài toán.",
     "samples": [
       {
         "input": "1\n1 2 3 4 5 6\n4 1 2 6 5 3",
@@ -5085,7 +5085,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_08_165971824.png"
+      "./images/problems/img_08_165971824.png"
     ],
     "hasImages": true,
     "testCount": 2
@@ -5583,7 +5583,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Một trong những bài toán kinh điển của lý thuyết đồ thị là bài toán Tô màu đồ thị. Bài toán được phát biểu như sau: Cho đồ thị vô hướng G =<V, E> được biểu diễn dưới dạng danh sách cạnh và số M. Nhiệm vụ của bạn là kiểm tra xem đồ thị có thể tô màu các đỉnh bằng nhiều nhất M màu sao cho hai đỉnh kề nhau đều có màu khác nhau hay không?\n\n![mcolor](/images/problems/img_09_168848471.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng kế tiếp đưa vào các bộ test. Mỗi bộ test gồm hai phần: phần thứ nhất đưa vào ba số V, E, M tương ứng với số đỉnh, số cạnh và số màu; phần thứ hai đưa vào các cạnh của đồ thị.\n- T, V, E, M thỏa mãn ràng buộc: 1≤T ≤100; 1≤V≤10; 1≤ E ≤N(N-1), 1≤V≤N.\n\n**Output:** \n- Đưa ra kết quả mỗi test theo từng dòng.",
+    "statement": "Một trong những bài toán kinh điển của lý thuyết đồ thị là bài toán Tô màu đồ thị. Bài toán được phát biểu như sau: Cho đồ thị vô hướng G =<V, E> được biểu diễn dưới dạng danh sách cạnh và số M. Nhiệm vụ của bạn là kiểm tra xem đồ thị có thể tô màu các đỉnh bằng nhiều nhất M màu sao cho hai đỉnh kề nhau đều có màu khác nhau hay không?\n\n![mcolor](./images/problems/img_09_168848471.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng kế tiếp đưa vào các bộ test. Mỗi bộ test gồm hai phần: phần thứ nhất đưa vào ba số V, E, M tương ứng với số đỉnh, số cạnh và số màu; phần thứ hai đưa vào các cạnh của đồ thị.\n- T, V, E, M thỏa mãn ràng buộc: 1≤T ≤100; 1≤V≤10; 1≤ E ≤N(N-1), 1≤V≤N.\n\n**Output:** \n- Đưa ra kết quả mỗi test theo từng dòng.",
     "samples": [
       {
         "input": "2\n4 5 3\n1 2\n2 3\n3 4\n4 1\n1 3\n3 3 2\n1 2\n2 3\n1 3",
@@ -5591,7 +5591,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_09_168848471.png"
+      "./images/problems/img_09_168848471.png"
     ],
     "hasImages": true,
     "testCount": 6
@@ -5621,7 +5621,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Đồ thị hai phía là một đồ thị đặc biệt, trong đó tập các đỉnh có thể được chia thành hai tập không giao nhau thỏa mãn điều kiện không có cạnh nối hai đỉnh bất kỳ thuộc cùng một tập. Cho đồ thị N đỉnh và M cạnh, bạn hãy kiểm tra đồ thị đã cho có phải là một đồ thị hai phía hay không?\n\n![download](/images/problems/img_10_168848951.png)\n\n**Input:** \n- Dòng đầu tiên là số lượng bộ test T (T ≤  20).\n- Mỗi test bắt đầu bởi số nguyên N và M (1 ≤  N, M ≤  1000).\n- M dòng tiếp theo, mỗi dòng gồm 2 số nguyên u, v cho biết có cạnh nối giữa đỉnh u và v.\n\n**Output:** \n- Với mỗi test, in ra “YES” nếu đồ thị đã cho là một đồ thị hai phía, in ra “NO” trong trường hợp ngược lại.",
+    "statement": "Đồ thị hai phía là một đồ thị đặc biệt, trong đó tập các đỉnh có thể được chia thành hai tập không giao nhau thỏa mãn điều kiện không có cạnh nối hai đỉnh bất kỳ thuộc cùng một tập. Cho đồ thị N đỉnh và M cạnh, bạn hãy kiểm tra đồ thị đã cho có phải là một đồ thị hai phía hay không?\n\n![download](./images/problems/img_10_168848951.png)\n\n**Input:** \n- Dòng đầu tiên là số lượng bộ test T (T ≤  20).\n- Mỗi test bắt đầu bởi số nguyên N và M (1 ≤  N, M ≤  1000).\n- M dòng tiếp theo, mỗi dòng gồm 2 số nguyên u, v cho biết có cạnh nối giữa đỉnh u và v.\n\n**Output:** \n- Với mỗi test, in ra “YES” nếu đồ thị đã cho là một đồ thị hai phía, in ra “NO” trong trường hợp ngược lại.",
     "samples": [
       {
         "input": "2\n5 4\n1 5\n1 3\n2 3\n4 5\n3 3\n1 2\n1 3\n2 3",
@@ -5629,7 +5629,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_10_168848951.png"
+      "./images/problems/img_10_168848951.png"
     ],
     "hasImages": true,
     "testCount": 6
@@ -5641,7 +5641,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Trên cánh đồng kích thước N x N có K chú cừu. Người nông dân sợ các chú cừu đi lạc nên đã làm một số rào chắn giữa các khu vực. Các chú cừu chỉ có thể di chuyển lên trên, xuống dưới, sang trái, sang phải khu vực bên cạnh, và không thể vượt qua được hàng rào.\n\nHai chú cừu A và B được gọi là ‘xa cách’ nếu như chúng không thể di chuyển tới vị trí của nhau. Các bạn hãy xác định xem số cặp chú cừu xa cách bằng nhau nhiêu?\n\n\n**Input:** \nDòng đầu tiên gồm 3 số nguyên dương N, K và M (1 ≤  N ≤  100, K ≤  100, M ≤  N^2).  M dòng tiếp theo, mỗi dòng gồm 4 số nguyên u, v, x, y cho biết có rào chắn ở giữa hai khu vực (u, v) và (x, y) (2 ô này cạnh nhau). K dòng cuối, mỗi dòng chứa 2 số nguyên là tọa độ của mỗi chú cừu.\n\n**Output:** \nIn ra số cặp chú cừu bị xa cách tìm được.\n\n![download](/images/problems/img_11_168849278.png)\n\n*Giải thích test: Cặp (3, 1) và (2, 1).*",
+    "statement": "Trên cánh đồng kích thước N x N có K chú cừu. Người nông dân sợ các chú cừu đi lạc nên đã làm một số rào chắn giữa các khu vực. Các chú cừu chỉ có thể di chuyển lên trên, xuống dưới, sang trái, sang phải khu vực bên cạnh, và không thể vượt qua được hàng rào.\n\nHai chú cừu A và B được gọi là ‘xa cách’ nếu như chúng không thể di chuyển tới vị trí của nhau. Các bạn hãy xác định xem số cặp chú cừu xa cách bằng nhau nhiêu?\n\n\n**Input:** \nDòng đầu tiên gồm 3 số nguyên dương N, K và M (1 ≤  N ≤  100, K ≤  100, M ≤  N^2).  M dòng tiếp theo, mỗi dòng gồm 4 số nguyên u, v, x, y cho biết có rào chắn ở giữa hai khu vực (u, v) và (x, y) (2 ô này cạnh nhau). K dòng cuối, mỗi dòng chứa 2 số nguyên là tọa độ của mỗi chú cừu.\n\n**Output:** \nIn ra số cặp chú cừu bị xa cách tìm được.\n\n![download](./images/problems/img_11_168849278.png)\n\n*Giải thích test: Cặp (3, 1) và (2, 1).*",
     "samples": [
       {
         "input": "3 3 3\n2 2 2 3\n3 3 3 2\n3 3 2 3\n3 3\n2 2\n2 3",
@@ -5649,7 +5649,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_11_168849278.png"
+      "./images/problems/img_11_168849278.png"
     ],
     "hasImages": true,
     "testCount": 1
@@ -5917,7 +5917,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho một đồ thị có hướng gồm N đỉnh và M cạnh. Nhiệm vụ của bạn là hãy tính khoảng cách trung bình ngắn nhất giữa hai node bất kì nếu như chúng liên thông với nhau. Input đảm bảo rằng trong một nhóm liên thông, nếu như u đi tới được v thì v cũng đi tới được v với mọi cặp u, v.\n\n![download](/images/problems/img_12_168857532.png)\n\n**Input:** \nDòng đầu tiên là số lượng bộ test T (T ≤ 20). Mỗi test bắt đầu bởi hai số nguyên N và M (1 ≤ N ≤ 100, M ≤ N*(N-1)/2). M dòng tiếp theo, mỗi dòng gồm 2 số nguyên u, v cho biết có cạnh nối đơn hướng từ u tới v.\n\n**Output:** \nVới mỗi test, in ra đáp án tìm được với độ chính xác 2 chữ số sau dấu phảy.\n\nGiải thích test 1: Ta có\n\nd(1, 2) = 1, d(1, 3) = 1, d(1, 4) = 2; d (2, 1) = 3, d(2, 3) = 2, d(2, 4) = 1;\n\nd(3, 1) = 1, d(3, 2) = 2, d(3, 4) = 3; d(4, 1) = 2, d(4, 2) = 3, d(4, 3) = 1.\n\nTrung bình bằng 22/12 = 1.83",
+    "statement": "Cho một đồ thị có hướng gồm N đỉnh và M cạnh. Nhiệm vụ của bạn là hãy tính khoảng cách trung bình ngắn nhất giữa hai node bất kì nếu như chúng liên thông với nhau. Input đảm bảo rằng trong một nhóm liên thông, nếu như u đi tới được v thì v cũng đi tới được v với mọi cặp u, v.\n\n![download](./images/problems/img_12_168857532.png)\n\n**Input:** \nDòng đầu tiên là số lượng bộ test T (T ≤ 20). Mỗi test bắt đầu bởi hai số nguyên N và M (1 ≤ N ≤ 100, M ≤ N*(N-1)/2). M dòng tiếp theo, mỗi dòng gồm 2 số nguyên u, v cho biết có cạnh nối đơn hướng từ u tới v.\n\n**Output:** \nVới mỗi test, in ra đáp án tìm được với độ chính xác 2 chữ số sau dấu phảy.\n\nGiải thích test 1: Ta có\n\nd(1, 2) = 1, d(1, 3) = 1, d(1, 4) = 2; d (2, 1) = 3, d(2, 3) = 2, d(2, 4) = 1;\n\nd(3, 1) = 1, d(3, 2) = 2, d(3, 4) = 3; d(4, 1) = 2, d(4, 2) = 3, d(4, 3) = 1.\n\nTrung bình bằng 22/12 = 1.83",
     "samples": [
       {
         "input": "2\n4 5\n1 2\n2 4\n1 3\n3 1\n4 3\n7 5\n1 2\n1 4\n4 2\n2 7\n7 1",
@@ -5925,7 +5925,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_12_168857532.png"
+      "./images/problems/img_12_168857532.png"
     ],
     "hasImages": true,
     "floatTolerance": 0.015,
@@ -5993,7 +5993,7 @@
     "difficulty": 3,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cây biểu thức là một cây nhị phân trong đó mỗi node trung gian là một phép toán, mỗi node lá là một toán hạng. Ví dụ với biểu thức P = 3 + ((5+9)*2) sẽ được biểu diễn như cây dưới đây.\n\n![download](/images/problems/img_13_169007933.png)\n\nĐối với cây biểu thức, duyệt theo thứ tự trước ta sẽ được biểu thức tiền tố, duyệt theo thứ tự sau ta sẽ được biểu thức hậu tố, duyệt theo thứ tự giữa ta được biểu thức trung tố. Chú ý, cây biểu thức luôn là cây nhị phân đầy (mỗi node trung gian đều có hai node con).\n\nCho biểu thức hậu tố P, hãy sử dụng cây biểu thức để đưa ra biểu thức trung tố tương ứng với biểu thức P.\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test là một biểu thức hậu tố P.\n- T, P thỏa mãn ràng buộc : 1≤T≤100; 1≤lengh(P)≤100.\n\n**Output:** \n- Đưa ra biểu thức trung tố tương ứng với P.",
+    "statement": "Cây biểu thức là một cây nhị phân trong đó mỗi node trung gian là một phép toán, mỗi node lá là một toán hạng. Ví dụ với biểu thức P = 3 + ((5+9)*2) sẽ được biểu diễn như cây dưới đây.\n\n![download](./images/problems/img_13_169007933.png)\n\nĐối với cây biểu thức, duyệt theo thứ tự trước ta sẽ được biểu thức tiền tố, duyệt theo thứ tự sau ta sẽ được biểu thức hậu tố, duyệt theo thứ tự giữa ta được biểu thức trung tố. Chú ý, cây biểu thức luôn là cây nhị phân đầy (mỗi node trung gian đều có hai node con).\n\nCho biểu thức hậu tố P, hãy sử dụng cây biểu thức để đưa ra biểu thức trung tố tương ứng với biểu thức P.\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test là một biểu thức hậu tố P.\n- T, P thỏa mãn ràng buộc : 1≤T≤100; 1≤lengh(P)≤100.\n\n**Output:** \n- Đưa ra biểu thức trung tố tương ứng với P.",
     "samples": [
       {
         "input": "2\nab+ef*g*-\nwlrb+-*",
@@ -6001,7 +6001,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_13_169007933.png"
+      "./images/problems/img_13_169007933.png"
     ],
     "hasImages": true,
     "checkerType": "nospace",
@@ -6014,7 +6014,7 @@
     "difficulty": 3,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho một cây biểu thức là một cây nhị phân đầy đủ bao gồm các phép toán +, -, \\*. / và một số toán hạng có giá trị nguyên. Nhiệm vụ của bạn là hãy tính toán giá trị biểu thức được biểu diễn trên cây nhị phân đầy đủ. Ví dụ với cây dưới đây là biểu diễn của biểu thức P = ( (5\\*4) + (100-20)) sẽ cho ta giá trị là 100.\n\n![download](/images/problems/img_13_169007933.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test là gồm hai dòng: dòng thứ nhất đưa vào N là số lượng node của cây; dòng thứ hai đưa vào nội dung các node của cây; các node được viết cách nhau một vài khoảng trống. Các số có giá trị nguyên không vượt quá 1000.\n- T, N, P thỏa mãn ràng buộc : 1≤T≤100; 1≤N, lenght(P)≤100.\n\n**Output:** \n- Đưa ra giá trị của cây biểu thức.",
+    "statement": "Cho một cây biểu thức là một cây nhị phân đầy đủ bao gồm các phép toán +, -, \\*. / và một số toán hạng có giá trị nguyên. Nhiệm vụ của bạn là hãy tính toán giá trị biểu thức được biểu diễn trên cây nhị phân đầy đủ. Ví dụ với cây dưới đây là biểu diễn của biểu thức P = ( (5\\*4) + (100-20)) sẽ cho ta giá trị là 100.\n\n![download](./images/problems/img_13_169007933.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test là gồm hai dòng: dòng thứ nhất đưa vào N là số lượng node của cây; dòng thứ hai đưa vào nội dung các node của cây; các node được viết cách nhau một vài khoảng trống. Các số có giá trị nguyên không vượt quá 1000.\n- T, N, P thỏa mãn ràng buộc : 1≤T≤100; 1≤N, lenght(P)≤100.\n\n**Output:** \n- Đưa ra giá trị của cây biểu thức.",
     "samples": [
       {
         "input": "2\n7\n+ * - 5 4 100 20\n3\n- 4 7 ",
@@ -6022,7 +6022,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_13_169007933.png"
+      "./images/problems/img_13_169007933.png"
     ],
     "hasImages": true,
     "testCount": 5
@@ -6052,7 +6052,7 @@
     "difficulty": 3,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho cây nhị phân, nhiệm vụ của bạn là duyệt cây theo Level-order. Phép duyệt level-order trên cây là phép thăm node theo từng mức của cây. Ví dụ với cây dưới đây sẽ cho ta kết quả của phép duyệt level-order: 20  8  22  4  12  10  14.\n\n![download](/images/problems/img_14_169009802.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 2 dòng: dòng đầu tiên đưa vào số N là số lượng cạnh của cây; dòng tiếp theo đưa vào N bộ ba (u, v, x), trong đó u là node cha, v là node con, x= R nếu v là con phải, x=L nếu v là con trái; u, v, x được viết cách nhau một vài khoảng trống.\n- T, N, u, v, thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤u, v≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả phép duyệt level-order theo từng dòng.",
+    "statement": "Cho cây nhị phân, nhiệm vụ của bạn là duyệt cây theo Level-order. Phép duyệt level-order trên cây là phép thăm node theo từng mức của cây. Ví dụ với cây dưới đây sẽ cho ta kết quả của phép duyệt level-order: 20  8  22  4  12  10  14.\n\n![download](./images/problems/img_14_169009802.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 2 dòng: dòng đầu tiên đưa vào số N là số lượng cạnh của cây; dòng tiếp theo đưa vào N bộ ba (u, v, x), trong đó u là node cha, v là node con, x= R nếu v là con phải, x=L nếu v là con trái; u, v, x được viết cách nhau một vài khoảng trống.\n- T, N, u, v, thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤u, v≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả phép duyệt level-order theo từng dòng.",
     "samples": [
       {
         "input": "2\n2\n1 2 R 1 3 L\n4\n10 20 L 10 30 R 20 40 L 20 60 R",
@@ -6060,7 +6060,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_14_169009802.png"
+      "./images/problems/img_14_169009802.png"
     ],
     "hasImages": true,
     "testCount": 6
@@ -6072,7 +6072,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho hai mảng là phép duyệt Inorder và Level-order, nhiệm vụ của bạn là xây dựng cây nhị phân và đưa ra kết quả phép duyệt Postorder. Level-order là phép duyệt theo từng mức của cây. Ví dụ như cây dưới đây ta có phép Inorder và Level-order như dưới đây:\n\nInorder : 4 8 10 12 14 20 22\n\nLevel order: 20 8 22 4 12 10 14\n\n![download](/images/problems/img_15_169010113.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 3 dòng: dòng đầu tiên đưa vào số N là số lượng node; dòng tiếp theo đưa vào N số là phép duyệt Inorder; dòng cuối cùng đưa vào N số là phép duyệt Level-order; các số được viết cách nhau một vài khoảng trống.\n- T, N, node thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤A[i]≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả phép duyệt Postorder theo từng dòng.",
+    "statement": "Cho hai mảng là phép duyệt Inorder và Level-order, nhiệm vụ của bạn là xây dựng cây nhị phân và đưa ra kết quả phép duyệt Postorder. Level-order là phép duyệt theo từng mức của cây. Ví dụ như cây dưới đây ta có phép Inorder và Level-order như dưới đây:\n\nInorder : 4 8 10 12 14 20 22\n\nLevel order: 20 8 22 4 12 10 14\n\n![download](./images/problems/img_15_169010113.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 3 dòng: dòng đầu tiên đưa vào số N là số lượng node; dòng tiếp theo đưa vào N số là phép duyệt Inorder; dòng cuối cùng đưa vào N số là phép duyệt Level-order; các số được viết cách nhau một vài khoảng trống.\n- T, N, node thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤A[i]≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả phép duyệt Postorder theo từng dòng.",
     "samples": [
       {
         "input": "2\n3\n1 0 2 \n0 1 2 \n7\n3 1 4 0 5 2 6 \n0 1 2 3 4 5 6 ",
@@ -6080,7 +6080,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_15_169010113.png"
+      "./images/problems/img_15_169010113.png"
     ],
     "hasImages": true,
     "testCount": 6
@@ -6092,7 +6092,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho cây nhị phân, nhiệm vụ của bạn là duyệt cây theo xoắn ốc (spiral-order). Phép. Ví dụ với cây dưới đây sẽ cho ta kết quả của phép duyệt spiral-order: 1 2 3  4 5 6 7.\n\n![download](/images/problems/img_17_169011045.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 2 dòng: dòng đầu tiên đưa vào số N là số lượng cạnh của cây; dòng tiếp theo đưa vào N bộ ba (u, v, x), trong đó u là node cha, v là node con, x= R nếu v là con phải, x=L nếu v là con trái; u, v, x được viết cách nhau một vài khoảng trống.\n- T, N, u, v, thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤u, v≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả phép duyệt Postorder theo từng dòng.",
+    "statement": "Cho cây nhị phân, nhiệm vụ của bạn là duyệt cây theo xoắn ốc (spiral-order). Phép. Ví dụ với cây dưới đây sẽ cho ta kết quả của phép duyệt spiral-order: 1 2 3  4 5 6 7.\n\n![download](./images/problems/img_17_169011045.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 2 dòng: dòng đầu tiên đưa vào số N là số lượng cạnh của cây; dòng tiếp theo đưa vào N bộ ba (u, v, x), trong đó u là node cha, v là node con, x= R nếu v là con phải, x=L nếu v là con trái; u, v, x được viết cách nhau một vài khoảng trống.\n- T, N, u, v, thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤u, v≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả phép duyệt Postorder theo từng dòng.",
     "samples": [
       {
         "input": "2\n2\n1 2 R 1 3 L\n4\n10 20 L 10 30 R 20 40 L 20 60 R",
@@ -6100,7 +6100,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_17_169011045.png"
+      "./images/problems/img_17_169011045.png"
     ],
     "hasImages": true,
     "testCount": 6
@@ -6112,7 +6112,7 @@
     "difficulty": 3,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho cây nhị phân, nhiệm vụ của bạn là kiểm tra xem tất cả các node lá của cây có cùng một mức hay không? Ví dụ với cây dưới đây sẽ cho ta kết quả là Yes.\n\n![download](/images/problems/img_18_169011286.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 2 dòng: dòng đầu tiên đưa vào số N là số lượng cạnh của cây; dòng tiếp theo đưa vào N bộ ba (u, v, x), trong đó u là node cha, v là node con, x= R nếu v là con phải, x=L nếu v là con trái; u, v, x được viết cách nhau một vài khoảng trống.\n- T, N, u, v, thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤u, v≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả phép duyệt Postorder theo từng dòng.",
+    "statement": "Cho cây nhị phân, nhiệm vụ của bạn là kiểm tra xem tất cả các node lá của cây có cùng một mức hay không? Ví dụ với cây dưới đây sẽ cho ta kết quả là Yes.\n\n![download](./images/problems/img_18_169011286.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 2 dòng: dòng đầu tiên đưa vào số N là số lượng cạnh của cây; dòng tiếp theo đưa vào N bộ ba (u, v, x), trong đó u là node cha, v là node con, x= R nếu v là con phải, x=L nếu v là con trái; u, v, x được viết cách nhau một vài khoảng trống.\n- T, N, u, v, thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤u, v≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả phép duyệt Postorder theo từng dòng.",
     "samples": [
       {
         "input": "2\n2\n1 2 R 1 3 L\n4\n10 20 L 10 30 R 20 40 L 20 60 R",
@@ -6120,7 +6120,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_18_169011286.png"
+      "./images/problems/img_18_169011286.png"
     ],
     "hasImages": true,
     "testCount": 5
@@ -6186,7 +6186,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho cây nhị phân, nhiệm vụ của bạn là tính tổng của tất cả các node lá bên phải trên cây? Ví dụ với cây dưới đây ta có kết quả là 2.\n\n![download](/images/problems/img_19_169011952.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 3 dòng: dòng đầu tiên đưa vào số N là số lượng cạnh của cây; dòng tiếp theo đưa vào N bộ ba (u, v, x), trong đó u là node cha, v là node con, x= R nếu v là con phải, x=L nếu v là con trái; u, v, x được viết cách nhau một vài khoảng trống.\n- T, N, u, v, thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤u, v≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả phép duyệt Postorder theo từng dòng.",
+    "statement": "Cho cây nhị phân, nhiệm vụ của bạn là tính tổng của tất cả các node lá bên phải trên cây? Ví dụ với cây dưới đây ta có kết quả là 2.\n\n![download](./images/problems/img_19_169011952.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 3 dòng: dòng đầu tiên đưa vào số N là số lượng cạnh của cây; dòng tiếp theo đưa vào N bộ ba (u, v, x), trong đó u là node cha, v là node con, x= R nếu v là con phải, x=L nếu v là con trái; u, v, x được viết cách nhau một vài khoảng trống.\n- T, N, u, v, thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤u, v≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả phép duyệt Postorder theo từng dòng.",
     "samples": [
       {
         "input": "2\n2\n1 2 L 1 3 R\n5\n10 20 L 10 30 R 20 40 L 20 60 R 30 90 L",
@@ -6194,7 +6194,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_19_169011952.png"
+      "./images/problems/img_19_169011952.png"
     ],
     "hasImages": true,
     "testCount": 6
@@ -6206,7 +6206,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho cây nhị phân có giá trị mỗi node là một số, nhiệm vụ của bạn là tìm tổng lớn nhất từ một node lá này sang một node lá khác? Ví dụ với cây dưới đây ta có tổng lớn nhất là 27.\n\n![download](/images/problems/img_20_169012115.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 3 dòng: dòng đầu tiên đưa vào số N là số lượng cạnh của cây; dòng tiếp theo đưa vào N bộ ba (u, v, x), trong đó u là node cha, v là node con, x= R nếu v là con phải, x=L nếu v là con trái; u, v, x được viết cách nhau một vài khoảng trống.\n- T, N, u, v, thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤u, v≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả phép duyệt Postorder theo từng dòng.",
+    "statement": "Cho cây nhị phân có giá trị mỗi node là một số, nhiệm vụ của bạn là tìm tổng lớn nhất từ một node lá này sang một node lá khác? Ví dụ với cây dưới đây ta có tổng lớn nhất là 27.\n\n![download](./images/problems/img_20_169012115.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 3 dòng: dòng đầu tiên đưa vào số N là số lượng cạnh của cây; dòng tiếp theo đưa vào N bộ ba (u, v, x), trong đó u là node cha, v là node con, x= R nếu v là con phải, x=L nếu v là con trái; u, v, x được viết cách nhau một vài khoảng trống.\n- T, N, u, v, thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤u, v≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả phép duyệt Postorder theo từng dòng.",
     "samples": [
       {
         "input": "1\n12\n-15 5 L -15 6 R 5 -8 L 5 1 R -8 2 L -8 -3 R 6 3 L 6 9 R 9 0 R 0 4 L 0 -1 R -1 10 L",
@@ -6214,7 +6214,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_20_169012115.png"
+      "./images/problems/img_20_169012115.png"
     ],
     "hasImages": true,
     "testCount": 6
@@ -6226,7 +6226,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho cây nhị phân, nhiệm vụ của bạn là dịch chuyển cây nhị phân thành cây nhị phân tìm kiếm. Phép dịch chuyển phải bảo toàn được cấu trúc cây nhị phân ban đầu. Ví dụ dưới đây sẽ minh họa phép dịch chuyển:\n\n![download](/images/problems/img_16_169010358.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 3 dòng: dòng đầu tiên đưa vào số N là số lượng cạnh của cây; dòng tiếp theo đưa vào N bộ ba (u, v, x), trong đó u là node cha, v là node con, x= R nếu v là con phải, x=L nếu v là con trái; u, v, x được viết cách nhau một vài khoảng trống.\n- T, N, u, v, thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤u, v≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả mỗi test theo từng dòng là phép duyệt Inorder của cây tìm kiếm.",
+    "statement": "Cho cây nhị phân, nhiệm vụ của bạn là dịch chuyển cây nhị phân thành cây nhị phân tìm kiếm. Phép dịch chuyển phải bảo toàn được cấu trúc cây nhị phân ban đầu. Ví dụ dưới đây sẽ minh họa phép dịch chuyển:\n\n![download](./images/problems/img_16_169010358.png)\n\n**Input:** \n- Dòng đầu tiên đưa vào số lượng bộ test T.\n- Những dòng tiếp theo đưa vào các bộ test. Mỗi bộ test gồm 3 dòng: dòng đầu tiên đưa vào số N là số lượng cạnh của cây; dòng tiếp theo đưa vào N bộ ba (u, v, x), trong đó u là node cha, v là node con, x= R nếu v là con phải, x=L nếu v là con trái; u, v, x được viết cách nhau một vài khoảng trống.\n- T, N, u, v, thỏa mãn ràng buộc: 1≤T≤100; 1≤N≤10<sup>3</sup>; 1≤u, v≤10<sup>4</sup>;\n\n**Output:** \n- Đưa ra kết quả mỗi test theo từng dòng là phép duyệt Inorder của cây tìm kiếm.",
     "samples": [
       {
         "input": "2\n2\n1 2 R 1 3 L\n4\n10 20 L 10 30 R 20 40 L 20 60 R",
@@ -6234,7 +6234,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_16_169010358.png"
+      "./images/problems/img_16_169010358.png"
     ],
     "hasImages": true,
     "testCount": 6
@@ -6462,7 +6462,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho một cây có N node, gốc tại 1. Với mỗi node lá, bạn hãy in ra đường đi từ node gốc tới nó.\n\n![download](/images/problems/img_21_169013925.png)\n\n**Input:** \n- Dòng đầu tiên là số lượng bộ test T( T≤ 20).\n- Mỗi test bắt đầu bằng số nguyên N (1 ≤ N ≤ 1000).\n- N-1 dòng tiếp theo, mỗi dòng gồm 2 số nguyên u, v cho biết node u nối với node v.\n\n**Output:** \n- Với mỗi test, in ra K dòng, trong đó K là số lượng node lá. Mỗi dòng là đường đi từ node gốc tới node lá X. Node lá nào có nhãn nhỏ hơn, in ra trước.",
+    "statement": "Cho một cây có N node, gốc tại 1. Với mỗi node lá, bạn hãy in ra đường đi từ node gốc tới nó.\n\n![download](./images/problems/img_21_169013925.png)\n\n**Input:** \n- Dòng đầu tiên là số lượng bộ test T( T≤ 20).\n- Mỗi test bắt đầu bằng số nguyên N (1 ≤ N ≤ 1000).\n- N-1 dòng tiếp theo, mỗi dòng gồm 2 số nguyên u, v cho biết node u nối với node v.\n\n**Output:** \n- Với mỗi test, in ra K dòng, trong đó K là số lượng node lá. Mỗi dòng là đường đi từ node gốc tới node lá X. Node lá nào có nhãn nhỏ hơn, in ra trước.",
     "samples": [
       {
         "input": "2\n5\n1 2\n1 3\n2 4\n2 5\n4\n1 2\n2 3\n3 4",
@@ -6470,7 +6470,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_21_169013925.png"
+      "./images/problems/img_21_169013925.png"
     ],
     "hasImages": true,
     "testCount": 6
@@ -6482,7 +6482,7 @@
     "difficulty": 4,
     "timeLimitMs": 2000,
     "memoryLimitKb": 65536,
-    "statement": "Cho một cây có N node, gốc tại 1. Có Q truy vấn, mỗi truy vấn yêu cầu bạn tìm khoảng cách giữa hai node u và v.\n\n![download](/images/problems/img_22_169014221.png)\n\n**Input:** \n- Dòng đầu tiên là số lượng bộ test T( T≤ 20).\n- Mỗi test bắt đầu bằng số nguyên N (1 ≤ N ≤ 1000). N-1 dòng tiếp theo, mỗi dòng gồm 2 số nguyên u, v cho biết node u nối với node v.\n- Dòng tiếp theo là số lượng truy vấn Q (1 ≤ Q ≤ 1000). Q dòng tiếp theo, mỗi dòng gồm 2 số nguyên u và v.\n\n**Output:** \n- Với mỗi test, in ra Q dòng là đáp án với mỗi truy vấn.",
+    "statement": "Cho một cây có N node, gốc tại 1. Có Q truy vấn, mỗi truy vấn yêu cầu bạn tìm khoảng cách giữa hai node u và v.\n\n![download](./images/problems/img_22_169014221.png)\n\n**Input:** \n- Dòng đầu tiên là số lượng bộ test T( T≤ 20).\n- Mỗi test bắt đầu bằng số nguyên N (1 ≤ N ≤ 1000). N-1 dòng tiếp theo, mỗi dòng gồm 2 số nguyên u, v cho biết node u nối với node v.\n- Dòng tiếp theo là số lượng truy vấn Q (1 ≤ Q ≤ 1000). Q dòng tiếp theo, mỗi dòng gồm 2 số nguyên u và v.\n\n**Output:** \n- Với mỗi test, in ra Q dòng là đáp án với mỗi truy vấn.",
     "samples": [
       {
         "input": "1\n8\n1 2\n1 3\n2 4\n2 5\n3 6\n3 7\n6 8\n5\n4 5\n4 6\n3 4\n2 4\n8 5",
@@ -6490,7 +6490,7 @@
       }
     ],
     "images": [
-      "/images/problems/img_22_169014221.png"
+      "./images/problems/img_22_169014221.png"
     ],
     "hasImages": true,
     "testCount": 4

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import {
   ListChecks,
+  GraduationCap,
   History,
   BarChart3,
   BookOpen,
@@ -12,6 +13,7 @@ import {
   Download,
   Upload,
 } from 'lucide-react';
+import { api } from '../utils/api';
 
 export default function Navbar({
   activeTab,
@@ -68,14 +70,22 @@ export default function Navbar({
       <header className="navbar">
         <div className="navbar-inner">
           <div className="brand" onClick={() => onNavigate('problems')}>
-            <img src="/images/ptit-logo.svg" alt="PTIT Logo" />
+            <img src="./images/ptit-logo.svg" alt="PTIT Logo" />
             <div>
               <div className="brand-title">CodePTIT · DSA</div>
-              <div className="brand-sub">Cấu trúc dữ liệu & Giải thuật — Tự luyện</div>
+              <div className="brand-sub">
+                {meta?.mode === 'static' ? 'GitHub Pages · Tự học & Chấm Online' : 'Cấu trúc dữ liệu & Giải thuật — Tự luyện'}
+              </div>
             </div>
           </div>
 
           <nav className="nav-links">
+            <button
+              className={`nav-btn ${activeTab === 'learn' ? 'active' : ''}`}
+              onClick={() => onNavigate('learn')}
+            >
+              <GraduationCap size={16} /> Kiến thức
+            </button>
             <button
               className={`nav-btn ${activeTab === 'problems' || activeTab === 'problem' ? 'active' : ''}`}
               onClick={() => onNavigate('problems')}
@@ -165,9 +175,9 @@ export default function Navbar({
 
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', paddingTop: 10, borderTop: '1px solid var(--border)' }}>
                 <div style={{ display: 'flex', gap: 8 }}>
-                  <a className="btn btn-sm" href="/api/export" download="codeptit_dsa_progress.json">
+                  <button type="button" className="btn btn-sm" onClick={() => api.exportProgress()}>
                     <Download size={14} /> Sao lưu
-                  </a>
+                  </button>
                   <label className="btn btn-sm" style={{ margin: 0 }}>
                     <Upload size={14} /> Khôi phục
                     <input type="file" accept=".json" style={{ display: 'none' }} onChange={handleImportFile} />

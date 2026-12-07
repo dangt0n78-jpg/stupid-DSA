@@ -1107,3 +1107,167 @@ a:hover {
 .star-btn.active {
   color: #eab308;
 }
+
+
+/* ===== LEARN DSA CURRICULUM VIEW ===== */
+.learn-layout {
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .learn-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.learn-sidebar {
+  position: sticky;
+  top: 72px;
+  max-height: calc(100vh - 90px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+@media (max-width: 960px) {
+  .learn-sidebar {
+    position: static;
+    max-height: 320px;
+  }
+}
+
+.learn-nav-list {
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.learn-nav-item {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 14px;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  border-left: 3px solid transparent;
+  background: var(--bg-card);
+  cursor: pointer;
+  transition: background 0.12s;
+}
+.learn-nav-item:hover {
+  background: var(--bg-hover);
+}
+.learn-nav-item.active {
+  background: var(--ptit-red-soft);
+  border-left-color: var(--ptit-red);
+}
+
+.learn-section-title {
+  margin: 0 0 10px 0;
+  font-size: 15.5px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--text-main);
+}
+
+.learn-callout {
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+}
+.learn-callout-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+.learn-callout-blue {
+  background: rgba(37, 99, 235, 0.08);
+  border-color: rgba(37, 99, 235, 0.25);
+}
+.learn-callout-blue .learn-callout-title {
+  color: #2563eb;
+}
+.learn-callout-green {
+  background: var(--ac-bg);
+  border-color: var(--ac-border);
+}
+.learn-callout-green .learn-callout-title {
+  color: var(--ac-text);
+}
+.learn-callout-warn {
+  background: var(--tle-bg);
+  border-color: rgba(234, 88, 12, 0.35);
+}
+.learn-callout-warn .learn-callout-title {
+  color: var(--tle-text);
+}
+[data-theme='dark'] .learn-callout-blue .learn-callout-title {
+  color: #60a5fa;
+}
+
+.learn-concept-card {
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+}
+
+.dsa-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.sim-box {
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-subtle);
+}
+
+.sim-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sim-cell {
+  min-width: 38px;
+  height: 38px;
+  padding: 0 8px;
+  border-radius: 6px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-card);
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.sim-cell.active {
+  border-color: var(--ptit-red);
+  background: var(--ptit-red-soft);
+  color: var(--ptit-red);
+}
+.sim-cell.ok {
+  border-color: #16a34a;
+  background: var(--ac-bg);
+  color: var(--ac-text);
+}
+.sim-cell.dim {
+  opacity: 0.35;
+}

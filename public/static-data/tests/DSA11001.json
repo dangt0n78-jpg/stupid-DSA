@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\nab+ef*g*-\nwlrb+-*",
+    "output": "a + b - e * f * g\nw * l - r + b"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "4\neb+gr*e*-\nllba+-*\nfe+ef*w*-\nfwga+-*",
+    "output": "e+b-g*r*e\r\nl*l-b+a\r\nf+e-e*f*w\r\nf*w-g+a"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "4\nwbbl+-*\neegg+-*\nwflr+-*\nel+er*f*-",
+    "output": "w*b-b+l\r\ne*e-g+g\r\nw*f-l+r\r\ne+l-e*r*f"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "2\nab+ef*g*-ab+ef*g*-\nwlrb+-*wlrb+-*",
+    "output": "a+b-e*f*g\r\nw*l-r+b"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "4\nge+al*l*-\nawgg+-*\nrg+le*l*-\nlbww+-*",
+    "output": "g+e-a*l*l\r\na*w-g+g\r\nr+g-l*e*l\r\nl*b-w+w"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "2\nbwrw+-*\negbw+-*",
+    "output": "b*w-r+w\r\ne*g-b+w"
+  }
+]

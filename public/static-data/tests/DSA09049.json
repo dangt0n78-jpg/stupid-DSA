@@ -1,0 +1,14 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "3\n1 1",
+    "output": "5 1 1"
+  },
+  {
+    "label": "Ví dụ 2",
+    "isSample": true,
+    "input": "5\n1 2 2 4",
+    "output": "13 8 1 3 1"
+  }
+]

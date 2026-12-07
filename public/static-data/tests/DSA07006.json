@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "(1+(2*(3+4)))",
+    "output": "(1+(2*3+4))\n(1+2*(3+4))\n(1+2*3+4)\n1+(2*(3+4))\n1+(2*3+4)\n1+2*(3+4)\n1+2*3+4"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "((1+2)*(3+4))",
+    "output": "((1+2)*3+4)\r\n(1+2)*(3+4)\r\n(1+2)*3+4\r\n(1+2*(3+4))\r\n(1+2*3+4)\r\n1+2*(3+4)\r\n1+2*3+4"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "(a+(b+c))",
+    "output": "(a+b+c)\r\na+(b+c)\r\na+b+c"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "(((1)+2)+3)",
+    "output": "((1)+2)+3\r\n((1)+2+3)\r\n((1+2)+3)\r\n(1)+2+3\r\n(1+2)+3\r\n(1+2+3)\r\n1+2+3"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "(1+(2+(3)))",
+    "output": "(1+(2+3))\r\n(1+2+(3))\r\n(1+2+3)\r\n1+(2+(3))\r\n1+(2+3)\r\n1+2+(3)\r\n1+2+3"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "((1+2)+3)",
+    "output": "(1+2)+3\r\n(1+2+3)\r\n1+2+3"
+  }
+]

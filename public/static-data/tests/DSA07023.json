@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\nI like this program very much\nmuch very program this like I",
+    "output": "much very program this like I\nI like this program very much"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "4\ngraph graph hello queue\nqueue ptit world world algorithm code\ngraph algorithm code code code world\nhello graph stack",
+    "output": "queue hello graph graph \r\ncode algorithm world world ptit queue \r\nworld code code code algorithm graph \r\nstack graph hello"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "4\ndsa code hello algorithm stack\nalgorithm ptit queue tree algorithm hello\ncode algorithm code dsa tree\nqueue graph algorithm",
+    "output": "stack algorithm hello code dsa \r\nhello algorithm tree queue ptit algorithm \r\ntree dsa code algorithm code \r\nalgorithm graph queue"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "4\nqueue algorithm algorithm algorithm hello algorithm\nworld world algorithm hello world\nptit hello dsa hello\ncode algorithm hello stack dsa code",
+    "output": "algorithm hello algorithm algorithm algorithm queue \r\nworld hello algorithm world world \r\nhello dsa hello ptit \r\ncode dsa stack hello algorithm code"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "4\nworld world dsa\nhello dsa ptit hello dsa tree stack hello\ntree algorithm hello hello code\nstack world code hello ptit algorithm ptit",
+    "output": "dsa world world \r\nhello stack tree dsa hello ptit dsa hello \r\ncode hello hello algorithm tree \r\nptit algorithm ptit hello code world stack"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "4\nstack ptit world tree\ntree ptit graph world dsa graph\nalgorithm code graph\nstack world graph world tree code",
+    "output": "tree world ptit stack \r\ngraph dsa world graph ptit tree \r\ngraph code algorithm \r\ncode tree world graph world stack"
+  }
+]

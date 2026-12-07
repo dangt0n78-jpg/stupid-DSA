@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\nabcd\ngeeks",
+    "output": "3\n3"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "4\ncgsd\nbdkge\neebd\nddke",
+    "output": "3\r\n4\r\n2\r\n2"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "4\nabdc\ngeeks\ngeeks\nacdb",
+    "output": "3\r\n3\r\n3\r\n3"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "2\nkaggs\nscgek",
+    "output": "3\r\n4"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "4\nabdc\nbacd\nbadc\nseegk",
+    "output": "3\r\n3\r\n3\r\n3"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "4\nsseks\nkkcbb\nekcg\nsaegg",
+    "output": "2\r\n3\r\n3\r\n3"
+  }
+]

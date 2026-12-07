@@ -6,6 +6,7 @@ import SubmissionHistory from './components/SubmissionHistory';
 import SubmissionModal from './components/SubmissionModal';
 import StatsView from './components/StatsView';
 import GuideView from './components/GuideView';
+import LearnView from './components/LearnView';
 import { api } from './utils/api';
 
 function parseHash() {
@@ -13,6 +14,7 @@ function parseHash() {
   if (hash.startsWith('problem/')) {
     return { tab: 'problem', code: decodeURIComponent(hash.slice('problem/'.length)).toUpperCase() };
   }
+  if (hash === 'learn') return { tab: 'learn', code: null };
   if (hash === 'history') return { tab: 'history', code: null };
   if (hash === 'stats') return { tab: 'stats', code: null };
   if (hash === 'guide') return { tab: 'guide', code: null };
@@ -91,8 +93,13 @@ export default function App() {
     return res.bookmarked;
   };
 
-  const handleJumpTopic = (topic) => {
-    setListFilterSeed({ topic, status: 'UNSOLVED' });
+  const handleToggleLearned = async (lessonId) => {
+    const res = await api.toggleLearnedLesson(lessonId);
+    setMeta((prev) => ({ ...prev, learnedLessons: res.learnedLessons }));
+  };
+
+  const handleJumpTopic = (topic, status = 'UNSOLVED') => {
+    setListFilterSeed({ topic, status });
     navigate('problems');
   };
 
@@ -131,6 +138,14 @@ export default function App() {
             onDataChanged={loadAll}
             onToggleBookmark={handleToggleBookmark}
             onInspectSubmission={setInspectSubId}
+            onToast={showToast}
+          />
+        ) : route.tab === 'learn' ? (
+          <LearnView
+            learnedLessons={meta?.learnedLessons || []}
+            onToggleLearned={handleToggleLearned}
+            onSelectProblem={(c) => navigate('problem', c)}
+            onJumpTopic={(topic) => handleJumpTopic(topic, 'ALL')}
             onToast={showToast}
           />
         ) : route.tab === 'history' ? (

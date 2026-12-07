@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "10 12\nW........WW.\n.WWW.....WWW\n....WW...WW.\n.........WW.\n.........W..\n..W......W..\n.W.W.....WW.\nW.W.W.....W.\n.W.W......W.\n..W.......W.",
+    "output": "3"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "7 4\nWW..\nW...\n.WWW\n.WWW\nW.W.\n...W\n.WW.",
+    "output": "1"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "6 6\nWW..W.\nW.WW.W\n.W..WW\n.WW.WW\nWW...W\n.W...W",
+    "output": "1"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "9 10\nWW.WW...WW\n........W.\n.WW...W...\nW.W...WW.W\nWW..W.WWWW\nW.W...W.W.\nW......WW.\nW.....W.WW\n.W..WW...W",
+    "output": "6"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "6 5\n..W..\nW..W.\nW...W\n...WW\n...W.\n.WW..",
+    "output": "2"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "8 6\nW.WW..\nW..WW.\n......\nWW....\nW....W\nW.W.WW\nW.WW.W\nW..W..",
+    "output": "4"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n2\n4",
+    "output": "HA\nHAAA\nHAHA"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "2\n7\n7",
+    "output": "HAAAAAA\r\nHAAAAHA\r\nHAAAHAA\r\nHAAHAAA\r\nHAAHAHA\r\nHAHAAAA\r\nHAHAAHA\r\nHAHAHAA\r\nHAAAAAA\r\nHAAAAHA\r\nHAAAHAA\r\nHAAHAAA\r\nHAAHAHA\r\nHAHAAAA\r\nHAHAAHA\r\nHAHAHAA"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "3\n6\n3\n3",
+    "output": "HAAAAA\r\nHAAAHA\r\nHAAHAA\r\nHAHAAA\r\nHAHAHA\r\nHAA\r\nHAA"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "4\n5\n4\n6\n7",
+    "output": "HAAAA\r\nHAAHA\r\nHAHAA\r\nHAAA\r\nHAHA\r\nHAAAAA\r\nHAAAHA\r\nHAAHAA\r\nHAHAAA\r\nHAHAHA\r\nHAAAAAA\r\nHAAAAHA\r\nHAAAHAA\r\nHAAHAAA\r\nHAAHAHA\r\nHAHAAAA\r\nHAHAAHA\r\nHAHAHAA"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "5\n6\n7\n6\n6\n7",
+    "output": "HAAAAA\r\nHAAAHA\r\nHAAHAA\r\nHAHAAA\r\nHAHAHA\r\nHAAAAAA\r\nHAAAAHA\r\nHAAAHAA\r\nHAAHAAA\r\nHAAHAHA\r\nHAHAAAA\r\nHAHAAHA\r\nHAHAHAA\r\nHAAAAA\r\nHAAAHA\r\nHAAHAA\r\nHAHAAA\r\nHAHAHA\r\nHAAAAA\r\nHAAAHA\r\nHAAHAA\r\nHAHAAA\r\nHAHAHA\r\nHAAAAAA\r\nHAAAAHA\r\nHAAAHAA\r\nHAAHAAA\r\nHAAHAHA\r\nHAHAAAA\r\nHAHAAHA\r\nHAHAHAA"
+  }
+]

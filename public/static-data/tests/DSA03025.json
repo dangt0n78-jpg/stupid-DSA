@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "1\n10\n39 55\n37 74\n0 1\n19 25\n65 76\n51 52\n19 21\n5 94\n46 65\n32 40",
+    "output": "5"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "1\n10\n55 39\n74 37\n1 0\n25 19\n76 65\n52 51\n21 19\n94 5\n65 46\n40 32",
+    "output": "10"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "1\n10\n55 39\n74 37\n1 0\n19 25\n65 76\n52 51\n21 19\n94 5\n65 46\n32 40",
+    "output": "9"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "1\n10\n39 55\n74 37\n1 0\n25 19\n65 76\n52 51\n19 21\n94 5\n65 46\n40 32",
+    "output": "9"
+  }
+]

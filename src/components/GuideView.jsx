@@ -1,16 +1,20 @@
 import React from 'react';
-import { CheckCircle2, XCircle, Terminal, Keyboard, ShieldCheck } from 'lucide-react';
+import { CheckCircle2, XCircle, Terminal, Keyboard, ShieldCheck, Globe } from 'lucide-react';
 import { VERDICT_META } from '../utils/api';
 
 export default function GuideView({ meta }) {
   const languages = Object.values(meta?.languages || {});
+  const isStatic = meta?.mode === 'static';
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16, maxWidth: 980, margin: '0 auto' }}>
       <div className="card">
         <div className="card-header">
           <h2 className="card-title">
-            <Terminal size={18} /> Trạng thái trình biên dịch trên máy (Local Online Judge)
+            {isStatic ? <Globe size={18} /> : <Terminal size={18} />}{' '}
+            {isStatic
+              ? 'Chế độ GitHub Pages (Chấm bài qua Sandbox Online & Lưu LocalStorage)'
+              : 'Trạng thái trình biên dịch trên máy (Local Online Judge)'}
           </h2>
         </div>
         <div className="table-wrap">
@@ -82,7 +86,7 @@ export default function GuideView({ meta }) {
               <strong>Đầy đủ 362/362 bài DSA CodePTIT</strong> kèm toàn bộ 22 hình ảnh minh họa gốc được lưu ngoại tuyến ngay trên máy — không cần đăng nhập hay đăng ký lớp học phần.
             </li>
             <li>
-              <strong>Hệ thống chấm thật trên máy:</strong> Biên dịch bằng <code>g++ -O2 -std=c++17</code> (cấp 256MB stack giống máy chủ Linux của CodePTIT), chấm lần lượt qua test ví dụ và nhiều bộ test ẩn đã kiểm chứng.
+              <strong>Hệ thống chấm bài linh hoạt:</strong> Khi chạy trên máy qua <code>START_CODEPTIT_DSA.bat</code>, code được biên dịch trực tiếp bằng <code>g++ -O2</code> siêu nhanh không cần mạng; khi truy cập qua <strong>GitHub Pages</strong>, hệ thống tự chuyển sang chấm qua Compiler Explorer Sandbox và lưu toàn bộ tiến độ vào trình duyệt (<code>localStorage</code>).
             </li>
             <li>
               <strong>Phím tắt trong Editor:</strong> <code>Ctrl + Enter</code> để chạy thử Input mẫu/tùy chỉnh; <code>Ctrl + Shift + Enter</code> để nộp bài chấm điểm ngay.

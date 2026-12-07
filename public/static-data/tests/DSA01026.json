@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "6",
+    "output": "866686\n866866\n868666\n868686"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "4",
+    "output": "8666\r\n8686"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "5",
+    "output": "86686\r\n86866"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "7",
+    "output": "8666866\r\n8668666\r\n8668686\r\n8686686\r\n8686866"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "8",
+    "output": "86668666\r\n86668686\r\n86686686\r\n86686866\r\n86866686\r\n86866866\r\n86868666\r\n86868686"
+  }
+]

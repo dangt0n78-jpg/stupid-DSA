@@ -242,7 +242,8 @@ export default function ProblemDetail({
 
   const statementHtml = useMemo(() => {
     if (!data?.problem?.statement) return '';
-    return marked.parse(data.problem.statement);
+    const fixed = data.problem.statement.replace(/(?:\.\.?\/|\/)?images\/problems\//g, './images/problems/');
+    return marked.parse(fixed);
   }, [data?.problem?.statement]);
 
   const handleProseClick = (e) => {

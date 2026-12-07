@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "3\n((a+b))\n(a+(b)/c)\n(a+b*(c-d))",
+    "output": "Yes\nYes\nNo"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "4\n((d+a))\n((a+c))\n(d+(b)/a)\n(d+b*(d-a))",
+    "output": "Yes\r\nYes\r\nYes\r\nNo"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "2\n(b+(c)/c)\n(c+c*(d-d))",
+    "output": "Yes\r\nNo"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "3\n(a+(d)/b)\n(d+(c)/c)\n(b+(a)/a)",
+    "output": "Yes\r\nYes\r\nYes"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "2\n((a+b))((a+b))\n(a+b*(c-d))(a+b*(c-d))",
+    "output": "Yes\r\nNo"
+  },
+  {
+    "label": "Test ẩn 5",
+    "isSample": false,
+    "input": "4\n(c+b*(d-c))\n((b+d))\n(a+(b)/b)\n((b+c))",
+    "output": "No\r\nYes\r\nYes\r\nYes"
+  }
+]

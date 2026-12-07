@@ -131,6 +131,8 @@ app.get('/api/meta', (req, res) => {
     diffStats,
     dailyActivity: dailyMap,
     bookmarksCount: userStore.bookmarks.length,
+    learnedLessons: userStore.learnedLessons || [],
+    mode: 'local',
   });
 });
 
@@ -325,6 +327,11 @@ app.post('/api/bookmarks/:code', (req, res) => {
   const code = req.params.code.toUpperCase();
   const bookmarked = store.toggleBookmark(code);
   res.json({ code, bookmarked });
+});
+
+app.post('/api/learn/:id', (req, res) => {
+  const learnedLessons = store.toggleLearnedLesson(req.params.id);
+  res.json({ learnedLessons });
 });
 
 app.post('/api/notes/:code', (req, res) => {

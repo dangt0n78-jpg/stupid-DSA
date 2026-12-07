@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Ví dụ 1",
+    "isSample": true,
+    "input": "2\n*+AB-CD\n*-A/BC-/AKL",
+    "output": "((A+B)*(C-D))\n((A-(B/C))*((A/K)-L))"
+  },
+  {
+    "label": "Test ẩn 1",
+    "isSample": false,
+    "input": "2\n*+DL-AC\n*+BD-DA",
+    "output": "((D+L)*(A-C))\r\n((B+D)*(D-A))"
+  },
+  {
+    "label": "Test ẩn 2",
+    "isSample": false,
+    "input": "4\n*-C/CD-/BBK\n*-L/LC-/LBL\n*+CA-KC\n*-L/DD-/DBC",
+    "output": "((C-(C/D))*((B/B)-K))\r\n((L-(L/C))*((L/B)-L))\r\n((C+A)*(K-C))\r\n((L-(D/D))*((D/B)-C))"
+  },
+  {
+    "label": "Test ẩn 3",
+    "isSample": false,
+    "input": "3\n*+AC-LK\n*-K/CA-/ACK\n*+LB-DD",
+    "output": "((A+C)*(L-K))\r\n((K-(C/A))*((A/C)-K))\r\n((L+B)*(D-D))"
+  },
+  {
+    "label": "Test ẩn 4",
+    "isSample": false,
+    "input": "2\n*+KK-KA\n*-L/AC-/DKL",
+    "output": "((K+K)*(K-A))\r\n((L-(A/C))*((D/K)-L))"
+  }
+]
